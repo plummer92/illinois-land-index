@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T20:05:33.354Z",
+  "generated_at": "2026-11-28T19:01:44.163Z",
   "county": "Grand",
   "candidates": [
     {
@@ -146865,11 +146865,11 @@
       }
     },
     {
-      "candidate_id": "08049-1715639",
-      "account_number": "M199959",
+      "candidate_id": "08049-1715263",
+      "account_number": "R309352",
       "parcel_number": "144726100151",
-      "owner_name": "LINKE, TREY E & JOLENE S",
-      "secondary_owner": "",
+      "owner_name": "EIGHT MILE LLC",
+      "secondary_owner": "C/O EDWIN & IDA LORENE LINKE",
       "county": "Grand",
       "state": "CO",
       "acres": 387.61829964391336,
@@ -147000,11 +147000,11 @@
       }
     },
     {
-      "candidate_id": "08049-1715263",
-      "account_number": "R309352",
+      "candidate_id": "08049-1715639",
+      "account_number": "M199959",
       "parcel_number": "144726100151",
-      "owner_name": "EIGHT MILE LLC",
-      "secondary_owner": "C/O EDWIN & IDA LORENE LINKE",
+      "owner_name": "LINKE, TREY E & JOLENE S",
+      "secondary_owner": "",
       "county": "Grand",
       "state": "CO",
       "acres": 387.61829964391336,

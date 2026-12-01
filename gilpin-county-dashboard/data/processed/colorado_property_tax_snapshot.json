@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T19:28:18.147056Z",
+  "generated_at": "2026-12-01T00:12:47.099389Z",
   "privacy": "Owner names and parcel identifiers are public assessor records. Owner mailing addresses are not published.",
   "counties": [
     {
       "name": "Boulder",
       "coverage": "official_bulk_assessor_roll",
-      "source_updated": "2026-11-29T19:28:18.147056Z",
+      "source_updated": "2026-12-01T00:12:47.099389Z",
       "tax_year": "2026",
       "accounts": 149229,
       "total_actual_value": 229643093266,
@@ -20,7 +20,7 @@
       "coverage": "public_treasurer_account_details",
       "accounts": 427,
       "accounts_due": 5,
-      "total_due": 35518.19,
+      "total_due": 35839.95,
       "payment_status_available": true,
       "source": "https://gilpincountyco-treasurer.tylerhost.net/treasurer/web/login.jsp"
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:25:06.103Z",
+  "generated_at": "2026-12-06T19:24:47.865Z",
   "policy": {
     "ok": true,
     "stale_days": 7,
@@ -13,8 +13,8 @@
     "indiana_statewide_parcels": {
       "name": "Indiana statewide parcels (Indianapolis area)",
       "status": "ok",
-      "attempted_at": "2026-12-05T19:25:24.738Z",
-      "last_success_at": "2026-12-05T19:25:24.738Z",
+      "attempted_at": "2026-12-06T19:25:07.520Z",
+      "last_success_at": "2026-12-06T19:25:07.520Z",
       "error": null
     }
   }

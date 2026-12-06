@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-05T19:25:06.103Z",
+  "generated_at": "2026-12-06T19:24:47.865Z",
   "sources": {
     "tennessee_statewide_parcels": {
       "name": "Tennessee statewide parcels (seven Knoxville-area counties)",
       "status": "ok",
-      "attempted_at": "2026-12-05T19:25:06.103Z",
-      "last_success_at": "2026-12-05T19:25:06.103Z",
+      "attempted_at": "2026-12-06T19:24:47.866Z",
+      "last_success_at": "2026-12-06T19:24:47.866Z",
       "error": null
     },
     "indiana_statewide_parcels": {
       "name": "Indiana statewide parcels (Indianapolis area)",
       "status": "ok",
-      "attempted_at": "2026-12-05T19:25:24.738Z",
-      "last_success_at": "2026-12-05T19:25:24.738Z",
+      "attempted_at": "2026-12-06T19:25:07.520Z",
+      "last_success_at": "2026-12-06T19:25:07.520Z",
       "error": null
     },
     "colorado_statewide_parcels": {
       "name": "Colorado statewide parcels (Gilpin area)",
       "status": "ok",
-      "attempted_at": "2026-12-05T19:25:33.908Z",
-      "last_success_at": "2026-12-05T19:25:33.908Z",
+      "attempted_at": "2026-12-06T19:25:16.242Z",
+      "last_success_at": "2026-12-06T19:25:16.242Z",
       "error": null
     },
     "colorado_property_taxes": {
       "name": "Colorado property taxes",
       "status": "ok",
-      "attempted_at": "2026-12-05T19:26:20.565Z",
-      "last_success_at": "2026-12-05T19:26:20.565Z",
+      "attempted_at": "2026-12-06T19:25:38.552Z",
+      "last_success_at": "2026-12-06T19:25:38.552Z",
       "error": null
     },
     "knox_county_parcels": {
       "name": "Knox County parcels",
       "status": "frozen",
-      "attempted_at": "2026-12-05T19:25:06.103Z",
+      "attempted_at": "2026-12-06T19:24:47.865Z",
       "last_success_at": "2026-10-15T15:38:58.574Z",
       "error": "No acceptable public no-login source is available: the Comptroller service was retired, the replacement statewide service excludes Knox, and KGIS requires authorization or a data license."
     }

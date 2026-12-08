@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:37:48.620Z",
+  "generated_at": "2026-12-08T22:29:40.372Z",
   "policy": {
     "ok": true,
     "stale_days": 7,
@@ -13,14 +13,14 @@
     "tennessee_statewide_parcels": {
       "name": "Tennessee statewide parcels (seven Knoxville-area counties)",
       "status": "ok",
-      "attempted_at": "2026-12-08T00:37:48.620Z",
-      "last_success_at": "2026-12-08T00:37:48.620Z",
+      "attempted_at": "2026-12-08T22:29:40.372Z",
+      "last_success_at": "2026-12-08T22:29:40.372Z",
       "error": null
     },
     "knox_county_parcels": {
       "name": "Knox County parcels",
       "status": "frozen",
-      "attempted_at": "2026-12-08T00:37:48.620Z",
+      "attempted_at": "2026-12-08T22:29:40.372Z",
       "last_success_at": "2026-10-15T15:38:58.574Z",
       "error": "No acceptable public no-login source is available: the Comptroller service was retired, the replacement statewide service excludes Knox, and KGIS requires authorization or a data license."
     }

@@ -1243,21 +1243,31 @@
       "quality_flag": 0,
       "median_listing_price": 234950,
       "median_days_on_market": 36,
-      "active_listing_count": 333,
+      "active_listing_count": 332,
       "new_listing_count": 248,
       "pending_listing_count": 222,
       "price_reduced_count": 168
+    },
+    {
+      "month": "2026-11",
+      "quality_flag": 0,
+      "median_listing_price": 224950,
+      "median_days_on_market": 38,
+      "active_listing_count": 376,
+      "new_listing_count": 200,
+      "pending_listing_count": 175,
+      "price_reduced_count": 160
     }
   ],
   "chatham_zip": {
     "postal_code": "62629",
-    "month": "2026-10",
+    "month": "2026-11",
     "quality_flag": 0,
-    "median_listing_price": 374900,
-    "median_days_on_market": 54,
+    "median_listing_price": 363725,
+    "median_days_on_market": 63,
     "active_listing_count": 29,
-    "new_listing_count": 12,
+    "new_listing_count": 10,
     "pending_listing_count": 18,
-    "price_reduced_count": 12
+    "price_reduced_count": 14
   }
 }

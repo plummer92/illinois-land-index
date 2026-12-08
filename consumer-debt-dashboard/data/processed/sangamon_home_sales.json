@@ -5,9 +5,9 @@
     "method_url": "https://tax.illinois.gov/localgovernments/property/mydecdatafiles.html",
     "form_url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/localgovernments/property/documents/ptax-203.pdf"
   },
-  "release_date": "2026-11-29",
-  "latest_recorded": "2026-11-25",
-  "latest_full_month": "2026-10",
+  "release_date": "2026-12-06",
+  "latest_recorded": "2026-12-04",
+  "latest_full_month": "2026-11",
   "bands": [
     {
       "id": "under150",
@@ -904,40 +904,79 @@
         },
         {
           "month": "2026-11",
-          "partial": true,
-          "count": 183,
-          "volume": 42793459,
-          "median": 202500,
+          "partial": false,
+          "count": 196,
+          "volume": 46764359,
+          "median": 203700.0,
           "bands": [
             {
               "id": "under150",
-              "count": 66,
-              "volume": 6112769,
-              "median": 100000.0
+              "count": 69,
+              "volume": 6491769,
+              "median": 100000
             },
             {
               "id": "150to250",
-              "count": 50,
-              "volume": 10077800,
-              "median": 202250.0
+              "count": 55,
+              "volume": 10997200,
+              "median": 202000
             },
             {
               "id": "250to350",
-              "count": 30,
-              "volume": 8938590,
-              "median": 299950.0
+              "count": 33,
+              "volume": 9851090,
+              "median": 300000
             },
             {
               "id": "350to500",
-              "count": 22,
-              "volume": 8602800,
-              "median": 377500.0
+              "count": 23,
+              "volume": 9062800,
+              "median": 380000
             },
             {
               "id": "500plus",
+              "count": 16,
+              "volume": 10361500,
+              "median": 550000.0
+            }
+          ]
+        },
+        {
+          "month": "2026-12",
+          "partial": true,
+          "count": 43,
+          "volume": 9739600,
+          "median": 221500,
+          "bands": [
+            {
+              "id": "under150",
+              "count": 12,
+              "volume": 991300,
+              "median": 76750.0
+            },
+            {
+              "id": "150to250",
               "count": 15,
-              "volume": 9061500,
-              "median": 550000
+              "volume": 2964900,
+              "median": 190000
+            },
+            {
+              "id": "250to350",
+              "count": 10,
+              "volume": 2965500,
+              "median": 302500.0
+            },
+            {
+              "id": "350to500",
+              "count": 3,
+              "volume": null,
+              "median": null
+            },
+            {
+              "id": "500plus",
+              "count": 3,
+              "volume": null,
+              "median": null
             }
           ]
         }
@@ -1806,22 +1845,22 @@
         },
         {
           "month": "2026-11",
-          "partial": true,
-          "count": 13,
-          "volume": 4890000,
-          "median": 372000,
+          "partial": false,
+          "count": 16,
+          "volume": 5422000,
+          "median": 305500.0,
           "bands": [
             {
               "id": "under150",
-              "count": 0,
-              "volume": 0,
+              "count": 1,
+              "volume": null,
               "median": null
             },
             {
               "id": "150to250",
-              "count": 4,
-              "volume": null,
-              "median": null
+              "count": 6,
+              "volume": 1272500,
+              "median": 207500.0
             },
             {
               "id": "250to350",
@@ -1838,6 +1877,45 @@
             {
               "id": "500plus",
               "count": 3,
+              "volume": null,
+              "median": null
+            }
+          ]
+        },
+        {
+          "month": "2026-12",
+          "partial": true,
+          "count": 3,
+          "volume": null,
+          "median": null,
+          "bands": [
+            {
+              "id": "under150",
+              "count": 0,
+              "volume": 0,
+              "median": null
+            },
+            {
+              "id": "150to250",
+              "count": 1,
+              "volume": null,
+              "median": null
+            },
+            {
+              "id": "250to350",
+              "count": 1,
+              "volume": null,
+              "median": null
+            },
+            {
+              "id": "350to500",
+              "count": 0,
+              "volume": 0,
+              "median": null
+            },
+            {
+              "id": "500plus",
+              "count": 1,
               "volume": null,
               "median": null
             }

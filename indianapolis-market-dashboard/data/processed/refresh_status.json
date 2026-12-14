@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T03:03:16.023Z",
+  "generated_at": "2026-12-14T02:32:43.611Z",
   "policy": {
     "ok": true,
     "stale_days": 7,
-    "ok_count": 4,
+    "ok_count": 3,
     "source_count": 4,
     "every_source_failed": false,
     "overdue_sources": [],
@@ -13,8 +13,8 @@
     "indiana_statewide_parcels": {
       "name": "Indiana statewide parcels (Indianapolis area)",
       "status": "ok",
-      "attempted_at": "2026-12-13T03:03:35.606Z",
-      "last_success_at": "2026-12-13T03:03:35.606Z",
+      "attempted_at": "2026-12-14T02:33:02.486Z",
+      "last_success_at": "2026-12-14T02:33:02.486Z",
       "error": null
     }
   }

@@ -5,8 +5,8 @@
     "method_url": "https://tax.illinois.gov/localgovernments/property/mydecdatafiles.html",
     "form_url": "https://tax.illinois.gov/content/dam/soi/en/web/tax/localgovernments/property/documents/ptax-203.pdf"
   },
-  "release_date": "2026-12-06",
-  "latest_recorded": "2026-12-04",
+  "release_date": "2026-12-13",
+  "latest_recorded": "2026-12-11",
   "latest_full_month": "2026-11",
   "bands": [
     {
@@ -944,39 +944,39 @@
         {
           "month": "2026-12",
           "partial": true,
-          "count": 43,
-          "volume": 9739600,
-          "median": 221500,
+          "count": 88,
+          "volume": 20006100,
+          "median": 207500.0,
           "bands": [
             {
               "id": "under150",
-              "count": 12,
-              "volume": 991300,
-              "median": 76750.0
+              "count": 27,
+              "volume": 2292800,
+              "median": 77000
             },
             {
               "id": "150to250",
-              "count": 15,
-              "volume": 2964900,
-              "median": 190000
+              "count": 29,
+              "volume": 5725800,
+              "median": 200000
             },
             {
               "id": "250to350",
-              "count": 10,
-              "volume": 2965500,
-              "median": 302500.0
+              "count": 18,
+              "volume": 5379100,
+              "median": 303500.0
             },
             {
               "id": "350to500",
-              "count": 3,
-              "volume": null,
-              "median": null
+              "count": 7,
+              "volume": 2755500,
+              "median": 385000
             },
             {
               "id": "500plus",
-              "count": 3,
-              "volume": null,
-              "median": null
+              "count": 7,
+              "volume": 3852900,
+              "median": 550000
             }
           ]
         }
@@ -1885,9 +1885,9 @@
         {
           "month": "2026-12",
           "partial": true,
-          "count": 3,
-          "volume": null,
-          "median": null,
+          "count": 6,
+          "volume": 2029300,
+          "median": 325000.0,
           "bands": [
             {
               "id": "under150",
@@ -1897,20 +1897,20 @@
             },
             {
               "id": "150to250",
-              "count": 1,
+              "count": 2,
               "volume": null,
               "median": null
             },
             {
               "id": "250to350",
-              "count": 1,
+              "count": 2,
               "volume": null,
               "median": null
             },
             {
               "id": "350to500",
-              "count": 0,
-              "volume": 0,
+              "count": 1,
+              "volume": null,
               "median": null
             },
             {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:06:03.416Z",
+  "generated_at": "2026-12-16T20:21:27.260Z",
   "title": "Knoxville-East Tennessee Public Parcel Summary",
   "privacy_note": "Public-safe aggregate import only. This file intentionally excludes owner names, mailing addresses, parcel IDs, and individual parcel geometry.",
   "sources": [
@@ -156,7 +156,7 @@
         }
       ],
       "source_status": "ok",
-      "data_as_of": "2026-12-16T05:06:00.675Z"
+      "data_as_of": "2026-12-16T20:21:25.552Z"
     },
     {
       "county": "Blount",
@@ -280,7 +280,7 @@
         }
       ],
       "source_status": "ok",
-      "data_as_of": "2026-12-16T05:06:00.895Z"
+      "data_as_of": "2026-12-16T20:21:25.808Z"
     },
     {
       "county": "Campbell",
@@ -404,7 +404,7 @@
         }
       ],
       "source_status": "ok",
-      "data_as_of": "2026-12-16T05:06:01.332Z"
+      "data_as_of": "2026-12-16T20:21:26.155Z"
     },
     {
       "county": "Knox",
@@ -649,7 +649,7 @@
         }
       ],
       "source_status": "ok",
-      "data_as_of": "2026-12-16T05:06:01.921Z"
+      "data_as_of": "2026-12-16T20:21:26.469Z"
     },
     {
       "county": "Roane",
@@ -773,7 +773,7 @@
         }
       ],
       "source_status": "ok",
-      "data_as_of": "2026-12-16T05:06:02.214Z"
+      "data_as_of": "2026-12-16T20:21:26.736Z"
     },
     {
       "county": "Sevier",
@@ -897,7 +897,7 @@
         }
       ],
       "source_status": "ok",
-      "data_as_of": "2026-12-16T05:06:02.441Z"
+      "data_as_of": "2026-12-16T20:21:26.991Z"
     },
     {
       "county": "Union",
@@ -1021,7 +1021,7 @@
         }
       ],
       "source_status": "ok",
-      "data_as_of": "2026-12-16T05:06:03.402Z"
+      "data_as_of": "2026-12-16T20:21:27.239Z"
     }
   ]
 }

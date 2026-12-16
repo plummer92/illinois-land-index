@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-16T05:06:00.250Z",
+  "generated_at": "2026-12-16T20:21:25.165Z",
   "sources": {
     "tennessee_statewide_parcels": {
       "name": "Tennessee statewide parcels (seven Knoxville-area counties)",
       "status": "ok",
-      "attempted_at": "2026-12-16T05:06:00.250Z",
-      "last_success_at": "2026-12-16T05:06:00.250Z",
+      "attempted_at": "2026-12-16T20:21:25.165Z",
+      "last_success_at": "2026-12-16T20:21:25.165Z",
       "error": null
     },
     "indiana_statewide_parcels": {
       "name": "Indiana statewide parcels (Indianapolis area)",
-      "status": "stale",
-      "attempted_at": "2026-12-16T05:06:19.955Z",
-      "last_success_at": "2026-12-14T02:33:02.486Z",
-      "error": "node scripts/import_indianapolis_parcel_summary.mjs exited 1"
+      "status": "ok",
+      "attempted_at": "2026-12-16T20:21:47.281Z",
+      "last_success_at": "2026-12-16T20:21:47.281Z",
+      "error": null
     },
     "colorado_statewide_parcels": {
       "name": "Colorado statewide parcels (Gilpin area)",
-      "status": "ok",
-      "attempted_at": "2026-12-16T05:06:20.231Z",
+      "status": "stale",
+      "attempted_at": "2026-12-16T20:21:49.500Z",
       "last_success_at": "2026-12-16T05:06:20.231Z",
-      "error": null
+      "error": "node scripts/import_gilpin_parcels.mjs exited 1"
     },
     "colorado_property_taxes": {
       "name": "Colorado property taxes",
       "status": "ok",
-      "attempted_at": "2026-12-16T05:07:02.059Z",
-      "last_success_at": "2026-12-16T05:07:02.059Z",
+      "attempted_at": "2026-12-16T20:23:56.600Z",
+      "last_success_at": "2026-12-16T20:23:56.600Z",
       "error": null
     },
     "knox_county_parcels": {
       "name": "Knox County parcels",
       "status": "frozen",
-      "attempted_at": "2026-12-16T05:06:00.250Z",
+      "attempted_at": "2026-12-16T20:21:25.165Z",
       "last_success_at": "2026-10-15T15:38:58.574Z",
       "error": "No acceptable public no-login source is available: the Comptroller service was retired, the replacement statewide service excludes Knox, and KGIS requires authorization or a data license."
     }

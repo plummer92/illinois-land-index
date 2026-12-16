@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T05:07:32.721160Z",
+  "generated_at": "2026-12-16T20:24:55.635320Z",
   "privacy": "Owner names and parcel identifiers are public assessor records. Owner mailing addresses are not published.",
   "counties": [
     {
       "name": "Boulder",
       "coverage": "official_bulk_assessor_roll",
-      "source_updated": "2026-12-16T05:07:32.721160Z",
+      "source_updated": "2026-12-16T20:24:55.635320Z",
       "tax_year": "2026",
-      "accounts": 149184,
-      "total_actual_value": 229862365781,
-      "total_assessed_value": 30801562558,
-      "estimated_annual_tax": 2891636087,
+      "accounts": 149183,
+      "total_actual_value": 229882808486,
+      "total_assessed_value": 30803871906,
+      "estimated_annual_tax": 2891861796,
       "average_mill_levy": 96.851,
       "payment_status_available": false,
       "source": "https://bouldercounty.gov/property-and-land/assessor/data-download/"

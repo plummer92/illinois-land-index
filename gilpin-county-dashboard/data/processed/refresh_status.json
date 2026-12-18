@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:15:39.080Z",
+  "generated_at": "2026-12-18T16:51:12.843Z",
   "policy": {
     "ok": true,
     "stale_days": 7,
@@ -13,15 +13,15 @@
     "colorado_statewide_parcels": {
       "name": "Colorado statewide parcels (Gilpin area)",
       "status": "ok",
-      "attempted_at": "2026-12-17T17:16:12.084Z",
-      "last_success_at": "2026-12-17T17:16:12.084Z",
+      "attempted_at": "2026-12-18T16:51:41.652Z",
+      "last_success_at": "2026-12-18T16:51:41.652Z",
       "error": null
     },
     "colorado_property_taxes": {
       "name": "Colorado property taxes",
       "status": "ok",
-      "attempted_at": "2026-12-17T17:17:40.079Z",
-      "last_success_at": "2026-12-17T17:17:40.079Z",
+      "attempted_at": "2026-12-18T16:52:33.217Z",
+      "last_success_at": "2026-12-18T16:52:33.217Z",
       "error": null
     }
   }

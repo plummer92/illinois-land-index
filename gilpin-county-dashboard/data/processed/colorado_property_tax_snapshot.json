@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T16:16:41.345631Z",
+  "generated_at": "2026-12-21T20:24:43.625948Z",
   "privacy": "Owner names and parcel identifiers are public assessor records. Owner mailing addresses are not published.",
   "counties": [
     {
       "name": "Boulder",
       "coverage": "official_bulk_assessor_roll",
-      "source_updated": "2026-12-20T16:16:41.345631Z",
+      "source_updated": "2026-12-21T20:24:43.625948Z",
       "tax_year": "2026",
       "accounts": 149169,
       "total_actual_value": 229880796286,

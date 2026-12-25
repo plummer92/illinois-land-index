@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T17:50:50.517Z",
+  "generated_at": "2026-12-25T17:51:53.724Z",
   "policy": {
     "ok": true,
     "stale_days": 7,
-    "ok_count": 3,
+    "ok_count": 4,
     "source_count": 4,
     "every_source_failed": false,
     "overdue_sources": [],
@@ -12,16 +12,16 @@
   "sources": {
     "colorado_statewide_parcels": {
       "name": "Colorado statewide parcels (Gilpin area)",
-      "status": "stale",
-      "attempted_at": "2026-12-24T17:51:20.097Z",
-      "last_success_at": "2026-12-23T18:00:42.085Z",
-      "error": "node scripts/import_gilpin_parcels.mjs exited 1"
+      "status": "ok",
+      "attempted_at": "2026-12-25T17:52:21.026Z",
+      "last_success_at": "2026-12-25T17:52:21.026Z",
+      "error": null
     },
     "colorado_property_taxes": {
       "name": "Colorado property taxes",
       "status": "ok",
-      "attempted_at": "2026-12-24T17:56:27.446Z",
-      "last_success_at": "2026-12-24T17:56:27.446Z",
+      "attempted_at": "2026-12-25T17:52:46.238Z",
+      "last_success_at": "2026-12-25T17:52:46.238Z",
       "error": null
     }
   }

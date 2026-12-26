@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:52:46.123Z",
+  "generated_at": "2026-12-26T16:55:56.099Z",
   "county": "Clear Creek",
   "candidates": [
     {
@@ -34577,81 +34577,6 @@
       }
     },
     {
-      "candidate_id": "08019-893181",
-      "account_number": "R007783",
-      "parcel_number": "184125100616",
-      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 752.199,
-      "situs_address": "1746 JONES PASS RD",
-      "city": "EMPIRE",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "12",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 19486260,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R007783",
-      "map_url": "https://www.google.com/maps?q=39.764168,-105.833608&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.8306,
-              39.76406
-            ],
-            [
-              -105.83194,
-              39.76372
-            ],
-            [
-              -105.83313,
-              39.76342
-            ],
-            [
-              -105.83566,
-              39.76277
-            ],
-            [
-              -105.83602,
-              39.76357
-            ],
-            [
-              -105.83628,
-              39.76413
-            ],
-            [
-              -105.83639,
-              39.76437
-            ],
-            [
-              -105.83639,
-              39.76438
-            ],
-            [
-              -105.83134,
-              39.76568
-            ],
-            [
-              -105.83134,
-              39.76568
-            ],
-            [
-              -105.8306,
-              39.76406
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "candidate_id": "08019-908416",
       "account_number": "R007783",
       "parcel_number": "184125100616",
@@ -34751,8 +34676,8 @@
       }
     },
     {
-      "candidate_id": "08019-893182",
-      "account_number": "R017269",
+      "candidate_id": "08019-893181",
+      "account_number": "R007783",
       "parcel_number": "184125100616",
       "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
       "secondary_owner": "",
@@ -34770,7 +34695,7 @@
       "appraised_value": 0,
       "assessed_value": 19486260,
       "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017269",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R007783",
       "map_url": "https://www.google.com/maps?q=39.764168,-105.833608&t=k",
       "score": 65,
       "geometry": {
@@ -34820,378 +34745,6 @@
             [
               -105.8306,
               39.76406
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-889145",
-      "account_number": "R007783",
-      "parcel_number": "184125100616",
-      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 752.199,
-      "situs_address": "1746 JONES PASS RD",
-      "city": "EMPIRE",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "12",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 19486260,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R007783",
-      "map_url": "https://www.google.com/maps?q=39.764988,-105.849403&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.83639,
-              39.76438
-            ],
-            [
-              -105.83674,
-              39.76429
-            ],
-            [
-              -105.83891,
-              39.76372
-            ],
-            [
-              -105.84144,
-              39.76307
-            ],
-            [
-              -105.84237,
-              39.76283
-            ],
-            [
-              -105.84379,
-              39.76246
-            ],
-            [
-              -105.84648,
-              39.76176
-            ],
-            [
-              -105.84579,
-              39.76019
-            ],
-            [
-              -105.84541,
-              39.75933
-            ],
-            [
-              -105.8451,
-              39.75862
-            ],
-            [
-              -105.84489,
-              39.75867
-            ],
-            [
-              -105.84473,
-              39.75832
-            ],
-            [
-              -105.84458,
-              39.75798
-            ],
-            [
-              -105.84453,
-              39.75787
-            ],
-            [
-              -105.84448,
-              39.75777
-            ],
-            [
-              -105.84602,
-              39.75728
-            ],
-            [
-              -105.84706,
-              39.75696
-            ],
-            [
-              -105.84945,
-              39.7562
-            ],
-            [
-              -105.84938,
-              39.75605
-            ],
-            [
-              -105.84961,
-              39.75599
-            ],
-            [
-              -105.85356,
-              39.76553
-            ],
-            [
-              -105.85252,
-              39.76579
-            ],
-            [
-              -105.85252,
-              39.76579
-            ],
-            [
-              -105.85305,
-              39.767
-            ],
-            [
-              -105.85305,
-              39.767
-            ],
-            [
-              -105.85611,
-              39.76624
-            ],
-            [
-              -105.85663,
-              39.76751
-            ],
-            [
-              -105.8588,
-              39.76697
-            ],
-            [
-              -105.8588,
-              39.76697
-            ],
-            [
-              -105.85909,
-              39.76765
-            ],
-            [
-              -105.8591,
-              39.76766
-            ],
-            [
-              -105.85948,
-              39.76852
-            ],
-            [
-              -105.85958,
-              39.76875
-            ],
-            [
-              -105.85985,
-              39.76937
-            ],
-            [
-              -105.85986,
-              39.7694
-            ],
-            [
-              -105.85941,
-              39.76952
-            ],
-            [
-              -105.85612,
-              39.77031
-            ],
-            [
-              -105.85612,
-              39.77032
-            ],
-            [
-              -105.85647,
-              39.77123
-            ],
-            [
-              -105.85594,
-              39.77136
-            ],
-            [
-              -105.85557,
-              39.77045
-            ],
-            [
-              -105.85454,
-              39.7707
-            ],
-            [
-              -105.85409,
-              39.76942
-            ],
-            [
-              -105.84953,
-              39.77058
-            ],
-            [
-              -105.84953,
-              39.77058
-            ],
-            [
-              -105.84878,
-              39.77014
-            ],
-            [
-              -105.84769,
-              39.7695
-            ],
-            [
-              -105.84737,
-              39.76983
-            ],
-            [
-              -105.84705,
-              39.77016
-            ],
-            [
-              -105.84829,
-              39.77089
-            ],
-            [
-              -105.84829,
-              39.77089
-            ],
-            [
-              -105.84299,
-              39.77219
-            ],
-            [
-              -105.8415,
-              39.76852
-            ],
-            [
-              -105.83835,
-              39.76933
-            ],
-            [
-              -105.83835,
-              39.76933
-            ],
-            [
-              -105.83639,
-              39.76438
-            ]
-          ],
-          [
-            [
-              -105.85038,
-              39.75899
-            ],
-            [
-              -105.84987,
-              39.75878
-            ],
-            [
-              -105.84875,
-              39.76042
-            ],
-            [
-              -105.84786,
-              39.76173
-            ],
-            [
-              -105.84776,
-              39.76188
-            ],
-            [
-              -105.84741,
-              39.76239
-            ],
-            [
-              -105.84791,
-              39.76259
-            ],
-            [
-              -105.85038,
-              39.75899
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-893183",
-      "account_number": "R007783",
-      "parcel_number": "184125100616",
-      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 752.199,
-      "situs_address": "1746 JONES PASS RD",
-      "city": "EMPIRE",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "12",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 19486260,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R007783",
-      "map_url": "https://www.google.com/maps?q=39.763189,-105.837710&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.83566,
-              39.76277
-            ],
-            [
-              -105.83673,
-              39.7625
-            ],
-            [
-              -105.8382,
-              39.76213
-            ],
-            [
-              -105.84073,
-              39.76148
-            ],
-            [
-              -105.84108,
-              39.76227
-            ],
-            [
-              -105.84144,
-              39.76307
-            ],
-            [
-              -105.83891,
-              39.76372
-            ],
-            [
-              -105.83674,
-              39.76429
-            ],
-            [
-              -105.83639,
-              39.76438
-            ],
-            [
-              -105.83639,
-              39.76437
-            ],
-            [
-              -105.83628,
-              39.76413
-            ],
-            [
-              -105.83602,
-              39.76357
-            ],
-            [
-              -105.83566,
-              39.76277
             ]
           ]
         ]
@@ -35297,8 +34850,8 @@
       }
     },
     {
-      "candidate_id": "08019-893184",
-      "account_number": "R017269",
+      "candidate_id": "08019-889145",
+      "account_number": "R007783",
       "parcel_number": "184125100616",
       "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
       "secondary_owner": "",
@@ -35316,90 +34869,7 @@
       "appraised_value": 0,
       "assessed_value": 19486260,
       "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017269",
-      "map_url": "https://www.google.com/maps?q=39.763189,-105.837710&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.83566,
-              39.76277
-            ],
-            [
-              -105.83673,
-              39.7625
-            ],
-            [
-              -105.8382,
-              39.76213
-            ],
-            [
-              -105.84073,
-              39.76148
-            ],
-            [
-              -105.84108,
-              39.76227
-            ],
-            [
-              -105.84144,
-              39.76307
-            ],
-            [
-              -105.83891,
-              39.76372
-            ],
-            [
-              -105.83674,
-              39.76429
-            ],
-            [
-              -105.83639,
-              39.76438
-            ],
-            [
-              -105.83639,
-              39.76437
-            ],
-            [
-              -105.83628,
-              39.76413
-            ],
-            [
-              -105.83602,
-              39.76357
-            ],
-            [
-              -105.83566,
-              39.76277
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-889146",
-      "account_number": "R017269",
-      "parcel_number": "184125100616",
-      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 752.199,
-      "situs_address": "1746 JONES PASS RD",
-      "city": "EMPIRE",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "12",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 19486260,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017269",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R007783",
       "map_url": "https://www.google.com/maps?q=39.764988,-105.849403&t=k",
       "score": 65,
       "geometry": {
@@ -35768,8 +35238,8 @@
       }
     },
     {
-      "candidate_id": "08019-910304",
-      "account_number": "R007783",
+      "candidate_id": "08019-893182",
+      "account_number": "R017269",
       "parcel_number": "184125100616",
       "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
       "secondary_owner": "",
@@ -35787,52 +35257,56 @@
       "appraised_value": 0,
       "assessed_value": 19486260,
       "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R007783",
-      "map_url": "https://www.google.com/maps?q=39.761744,-105.842803&t=k",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017269",
+      "map_url": "https://www.google.com/maps?q=39.764168,-105.833608&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.84073,
-              39.76148
+              -105.8306,
+              39.76406
             ],
             [
-              -105.84236,
-              39.76107
+              -105.83194,
+              39.76372
             ],
             [
-              -105.84326,
-              39.76084
+              -105.83313,
+              39.76342
             ],
             [
-              -105.84579,
-              39.76019
+              -105.83566,
+              39.76277
             ],
             [
-              -105.84648,
-              39.76176
+              -105.83602,
+              39.76357
             ],
             [
-              -105.84379,
-              39.76246
+              -105.83628,
+              39.76413
             ],
             [
-              -105.84237,
-              39.76283
+              -105.83639,
+              39.76437
             ],
             [
-              -105.84144,
-              39.76307
+              -105.83639,
+              39.76438
             ],
             [
-              -105.84108,
-              39.76227
+              -105.83134,
+              39.76568
             ],
             [
-              -105.84073,
-              39.76148
+              -105.83134,
+              39.76568
+            ],
+            [
+              -105.8306,
+              39.76406
             ]
           ]
         ]
@@ -35938,7 +35412,7 @@
       }
     },
     {
-      "candidate_id": "08019-910305",
+      "candidate_id": "08019-889146",
       "account_number": "R017269",
       "parcel_number": "184125100616",
       "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
@@ -35958,51 +35432,269 @@
       "assessed_value": 19486260,
       "source_updated": "4/23/2026",
       "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017269",
-      "map_url": "https://www.google.com/maps?q=39.761744,-105.842803&t=k",
+      "map_url": "https://www.google.com/maps?q=39.764988,-105.849403&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.84073,
-              39.76148
+              -105.83639,
+              39.76438
             ],
             [
-              -105.84236,
-              39.76107
+              -105.83674,
+              39.76429
             ],
             [
-              -105.84326,
-              39.76084
-            ],
-            [
-              -105.84579,
-              39.76019
-            ],
-            [
-              -105.84648,
-              39.76176
-            ],
-            [
-              -105.84379,
-              39.76246
-            ],
-            [
-              -105.84237,
-              39.76283
+              -105.83891,
+              39.76372
             ],
             [
               -105.84144,
               39.76307
             ],
             [
-              -105.84108,
-              39.76227
+              -105.84237,
+              39.76283
             ],
             [
-              -105.84073,
-              39.76148
+              -105.84379,
+              39.76246
+            ],
+            [
+              -105.84648,
+              39.76176
+            ],
+            [
+              -105.84579,
+              39.76019
+            ],
+            [
+              -105.84541,
+              39.75933
+            ],
+            [
+              -105.8451,
+              39.75862
+            ],
+            [
+              -105.84489,
+              39.75867
+            ],
+            [
+              -105.84473,
+              39.75832
+            ],
+            [
+              -105.84458,
+              39.75798
+            ],
+            [
+              -105.84453,
+              39.75787
+            ],
+            [
+              -105.84448,
+              39.75777
+            ],
+            [
+              -105.84602,
+              39.75728
+            ],
+            [
+              -105.84706,
+              39.75696
+            ],
+            [
+              -105.84945,
+              39.7562
+            ],
+            [
+              -105.84938,
+              39.75605
+            ],
+            [
+              -105.84961,
+              39.75599
+            ],
+            [
+              -105.85356,
+              39.76553
+            ],
+            [
+              -105.85252,
+              39.76579
+            ],
+            [
+              -105.85252,
+              39.76579
+            ],
+            [
+              -105.85305,
+              39.767
+            ],
+            [
+              -105.85305,
+              39.767
+            ],
+            [
+              -105.85611,
+              39.76624
+            ],
+            [
+              -105.85663,
+              39.76751
+            ],
+            [
+              -105.8588,
+              39.76697
+            ],
+            [
+              -105.8588,
+              39.76697
+            ],
+            [
+              -105.85909,
+              39.76765
+            ],
+            [
+              -105.8591,
+              39.76766
+            ],
+            [
+              -105.85948,
+              39.76852
+            ],
+            [
+              -105.85958,
+              39.76875
+            ],
+            [
+              -105.85985,
+              39.76937
+            ],
+            [
+              -105.85986,
+              39.7694
+            ],
+            [
+              -105.85941,
+              39.76952
+            ],
+            [
+              -105.85612,
+              39.77031
+            ],
+            [
+              -105.85612,
+              39.77032
+            ],
+            [
+              -105.85647,
+              39.77123
+            ],
+            [
+              -105.85594,
+              39.77136
+            ],
+            [
+              -105.85557,
+              39.77045
+            ],
+            [
+              -105.85454,
+              39.7707
+            ],
+            [
+              -105.85409,
+              39.76942
+            ],
+            [
+              -105.84953,
+              39.77058
+            ],
+            [
+              -105.84953,
+              39.77058
+            ],
+            [
+              -105.84878,
+              39.77014
+            ],
+            [
+              -105.84769,
+              39.7695
+            ],
+            [
+              -105.84737,
+              39.76983
+            ],
+            [
+              -105.84705,
+              39.77016
+            ],
+            [
+              -105.84829,
+              39.77089
+            ],
+            [
+              -105.84829,
+              39.77089
+            ],
+            [
+              -105.84299,
+              39.77219
+            ],
+            [
+              -105.8415,
+              39.76852
+            ],
+            [
+              -105.83835,
+              39.76933
+            ],
+            [
+              -105.83835,
+              39.76933
+            ],
+            [
+              -105.83639,
+              39.76438
+            ]
+          ],
+          [
+            [
+              -105.85038,
+              39.75899
+            ],
+            [
+              -105.84987,
+              39.75878
+            ],
+            [
+              -105.84875,
+              39.76042
+            ],
+            [
+              -105.84786,
+              39.76173
+            ],
+            [
+              -105.84776,
+              39.76188
+            ],
+            [
+              -105.84741,
+              39.76239
+            ],
+            [
+              -105.84791,
+              39.76259
+            ],
+            [
+              -105.85038,
+              39.75899
             ]
           ]
         ]
@@ -36086,6 +35778,702 @@
             [
               -105.8302,
               39.75743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-893183",
+      "account_number": "R007783",
+      "parcel_number": "184125100616",
+      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 752.199,
+      "situs_address": "1746 JONES PASS RD",
+      "city": "EMPIRE",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "12",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 19486260,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R007783",
+      "map_url": "https://www.google.com/maps?q=39.763189,-105.837710&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.83566,
+              39.76277
+            ],
+            [
+              -105.83673,
+              39.7625
+            ],
+            [
+              -105.8382,
+              39.76213
+            ],
+            [
+              -105.84073,
+              39.76148
+            ],
+            [
+              -105.84108,
+              39.76227
+            ],
+            [
+              -105.84144,
+              39.76307
+            ],
+            [
+              -105.83891,
+              39.76372
+            ],
+            [
+              -105.83674,
+              39.76429
+            ],
+            [
+              -105.83639,
+              39.76438
+            ],
+            [
+              -105.83639,
+              39.76437
+            ],
+            [
+              -105.83628,
+              39.76413
+            ],
+            [
+              -105.83602,
+              39.76357
+            ],
+            [
+              -105.83566,
+              39.76277
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-908436",
+      "account_number": "R017269",
+      "parcel_number": "184125100616",
+      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 752.199,
+      "situs_address": "1746 JONES PASS RD",
+      "city": "EMPIRE",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "12",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 19486260,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017269",
+      "map_url": "https://www.google.com/maps?q=39.757485,-105.831484&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.8302,
+              39.75743
+            ],
+            [
+              -105.83058,
+              39.75734
+            ],
+            [
+              -105.83067,
+              39.7574
+            ],
+            [
+              -105.83082,
+              39.75727
+            ],
+            [
+              -105.83276,
+              39.75677
+            ],
+            [
+              -105.83292,
+              39.75711
+            ],
+            [
+              -105.83307,
+              39.75745
+            ],
+            [
+              -105.83309,
+              39.75749
+            ],
+            [
+              -105.83311,
+              39.75753
+            ],
+            [
+              -105.83161,
+              39.75792
+            ],
+            [
+              -105.83012,
+              39.7583
+            ],
+            [
+              -105.83016,
+              39.75787
+            ],
+            [
+              -105.8302,
+              39.75743
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-910304",
+      "account_number": "R007783",
+      "parcel_number": "184125100616",
+      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 752.199,
+      "situs_address": "1746 JONES PASS RD",
+      "city": "EMPIRE",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "12",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 19486260,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R007783",
+      "map_url": "https://www.google.com/maps?q=39.761744,-105.842803&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.84073,
+              39.76148
+            ],
+            [
+              -105.84236,
+              39.76107
+            ],
+            [
+              -105.84326,
+              39.76084
+            ],
+            [
+              -105.84579,
+              39.76019
+            ],
+            [
+              -105.84648,
+              39.76176
+            ],
+            [
+              -105.84379,
+              39.76246
+            ],
+            [
+              -105.84237,
+              39.76283
+            ],
+            [
+              -105.84144,
+              39.76307
+            ],
+            [
+              -105.84108,
+              39.76227
+            ],
+            [
+              -105.84073,
+              39.76148
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-908437",
+      "account_number": "R007783",
+      "parcel_number": "184125100616",
+      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 752.199,
+      "situs_address": "1746 JONES PASS RD",
+      "city": "EMPIRE",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "12",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 19486260,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R007783",
+      "map_url": "https://www.google.com/maps?q=39.757279,-105.835510&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.83311,
+              39.75753
+            ],
+            [
+              -105.83309,
+              39.75749
+            ],
+            [
+              -105.83307,
+              39.75745
+            ],
+            [
+              -105.83474,
+              39.75702
+            ],
+            [
+              -105.8356,
+              39.75679
+            ],
+            [
+              -105.83671,
+              39.75651
+            ],
+            [
+              -105.83813,
+              39.75614
+            ],
+            [
+              -105.8383,
+              39.75655
+            ],
+            [
+              -105.83847,
+              39.75692
+            ],
+            [
+              -105.83848,
+              39.75694
+            ],
+            [
+              -105.83848,
+              39.75695
+            ],
+            [
+              -105.83671,
+              39.75741
+            ],
+            [
+              -105.83596,
+              39.75761
+            ],
+            [
+              -105.8351,
+              39.75783
+            ],
+            [
+              -105.83344,
+              39.75826
+            ],
+            [
+              -105.83342,
+              39.75821
+            ],
+            [
+              -105.83327,
+              39.75789
+            ],
+            [
+              -105.83311,
+              39.75753
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-893184",
+      "account_number": "R017269",
+      "parcel_number": "184125100616",
+      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 752.199,
+      "situs_address": "1746 JONES PASS RD",
+      "city": "EMPIRE",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "12",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 19486260,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017269",
+      "map_url": "https://www.google.com/maps?q=39.763189,-105.837710&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.83566,
+              39.76277
+            ],
+            [
+              -105.83673,
+              39.7625
+            ],
+            [
+              -105.8382,
+              39.76213
+            ],
+            [
+              -105.84073,
+              39.76148
+            ],
+            [
+              -105.84108,
+              39.76227
+            ],
+            [
+              -105.84144,
+              39.76307
+            ],
+            [
+              -105.83891,
+              39.76372
+            ],
+            [
+              -105.83674,
+              39.76429
+            ],
+            [
+              -105.83639,
+              39.76438
+            ],
+            [
+              -105.83639,
+              39.76437
+            ],
+            [
+              -105.83628,
+              39.76413
+            ],
+            [
+              -105.83602,
+              39.76357
+            ],
+            [
+              -105.83566,
+              39.76277
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-908438",
+      "account_number": "R017269",
+      "parcel_number": "184125100616",
+      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 752.199,
+      "situs_address": "1746 JONES PASS RD",
+      "city": "EMPIRE",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "12",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 19486260,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017269",
+      "map_url": "https://www.google.com/maps?q=39.757279,-105.835510&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.83311,
+              39.75753
+            ],
+            [
+              -105.83309,
+              39.75749
+            ],
+            [
+              -105.83307,
+              39.75745
+            ],
+            [
+              -105.83474,
+              39.75702
+            ],
+            [
+              -105.8356,
+              39.75679
+            ],
+            [
+              -105.83671,
+              39.75651
+            ],
+            [
+              -105.83813,
+              39.75614
+            ],
+            [
+              -105.8383,
+              39.75655
+            ],
+            [
+              -105.83847,
+              39.75692
+            ],
+            [
+              -105.83848,
+              39.75694
+            ],
+            [
+              -105.83848,
+              39.75695
+            ],
+            [
+              -105.83671,
+              39.75741
+            ],
+            [
+              -105.83596,
+              39.75761
+            ],
+            [
+              -105.8351,
+              39.75783
+            ],
+            [
+              -105.83344,
+              39.75826
+            ],
+            [
+              -105.83342,
+              39.75821
+            ],
+            [
+              -105.83327,
+              39.75789
+            ],
+            [
+              -105.83311,
+              39.75753
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-910305",
+      "account_number": "R017269",
+      "parcel_number": "184125100616",
+      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 752.199,
+      "situs_address": "1746 JONES PASS RD",
+      "city": "EMPIRE",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "12",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 19486260,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017269",
+      "map_url": "https://www.google.com/maps?q=39.761744,-105.842803&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.84073,
+              39.76148
+            ],
+            [
+              -105.84236,
+              39.76107
+            ],
+            [
+              -105.84326,
+              39.76084
+            ],
+            [
+              -105.84579,
+              39.76019
+            ],
+            [
+              -105.84648,
+              39.76176
+            ],
+            [
+              -105.84379,
+              39.76246
+            ],
+            [
+              -105.84237,
+              39.76283
+            ],
+            [
+              -105.84144,
+              39.76307
+            ],
+            [
+              -105.84108,
+              39.76227
+            ],
+            [
+              -105.84073,
+              39.76148
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-907947",
+      "account_number": "R007783",
+      "parcel_number": "184125100616",
+      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 752.199,
+      "situs_address": "1746 JONES PASS RD",
+      "city": "EMPIRE",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "12",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 19486260,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R007783",
+      "map_url": "https://www.google.com/maps?q=39.756545,-105.841373&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.83848,
+              39.75695
+            ],
+            [
+              -105.8398,
+              39.75658
+            ],
+            [
+              -105.84014,
+              39.75649
+            ],
+            [
+              -105.84098,
+              39.75625
+            ],
+            [
+              -105.84234,
+              39.75587
+            ],
+            [
+              -105.84347,
+              39.75556
+            ],
+            [
+              -105.84364,
+              39.75593
+            ],
+            [
+              -105.84365,
+              39.75593
+            ],
+            [
+              -105.84365,
+              39.75594
+            ],
+            [
+              -105.84382,
+              39.75631
+            ],
+            [
+              -105.84329,
+              39.75646
+            ],
+            [
+              -105.84234,
+              39.75672
+            ],
+            [
+              -105.84132,
+              39.75701
+            ],
+            [
+              -105.84047,
+              39.75725
+            ],
+            [
+              -105.83882,
+              39.75771
+            ],
+            [
+              -105.83865,
+              39.75733
+            ],
+            [
+              -105.83848,
+              39.75695
             ]
           ]
         ]
@@ -36223,7 +36611,7 @@
       }
     },
     {
-      "candidate_id": "08019-908436",
+      "candidate_id": "08019-907948",
       "account_number": "R017269",
       "parcel_number": "184125100616",
       "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
@@ -36243,63 +36631,79 @@
       "assessed_value": 19486260,
       "source_updated": "4/23/2026",
       "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017269",
-      "map_url": "https://www.google.com/maps?q=39.757485,-105.831484&t=k",
+      "map_url": "https://www.google.com/maps?q=39.756545,-105.841373&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.8302,
-              39.75743
+              -105.83848,
+              39.75695
             ],
             [
-              -105.83058,
-              39.75734
+              -105.8398,
+              39.75658
             ],
             [
-              -105.83067,
-              39.7574
+              -105.84014,
+              39.75649
             ],
             [
-              -105.83082,
-              39.75727
+              -105.84098,
+              39.75625
             ],
             [
-              -105.83276,
-              39.75677
+              -105.84234,
+              39.75587
             ],
             [
-              -105.83292,
-              39.75711
+              -105.84347,
+              39.75556
             ],
             [
-              -105.83307,
-              39.75745
+              -105.84364,
+              39.75593
             ],
             [
-              -105.83309,
-              39.75749
+              -105.84365,
+              39.75593
             ],
             [
-              -105.83311,
-              39.75753
+              -105.84365,
+              39.75594
             ],
             [
-              -105.83161,
-              39.75792
+              -105.84382,
+              39.75631
             ],
             [
-              -105.83012,
-              39.7583
+              -105.84329,
+              39.75646
             ],
             [
-              -105.83016,
-              39.75787
+              -105.84234,
+              39.75672
             ],
             [
-              -105.8302,
-              39.75743
+              -105.84132,
+              39.75701
+            ],
+            [
+              -105.84047,
+              39.75725
+            ],
+            [
+              -105.83882,
+              39.75771
+            ],
+            [
+              -105.83865,
+              39.75733
+            ],
+            [
+              -105.83848,
+              39.75695
             ]
           ]
         ]
@@ -36437,7 +36841,7 @@
       }
     },
     {
-      "candidate_id": "08019-908437",
+      "candidate_id": "08019-907939",
       "account_number": "R007783",
       "parcel_number": "184125100616",
       "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
@@ -36457,83 +36861,63 @@
       "assessed_value": 19486260,
       "source_updated": "4/23/2026",
       "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R007783",
-      "map_url": "https://www.google.com/maps?q=39.757279,-105.835510&t=k",
+      "map_url": "https://www.google.com/maps?q=39.758942,-105.842104&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.83311,
-              39.75753
+              -105.83976,
+              39.75931
             ],
             [
-              -105.83309,
-              39.75749
+              -105.84185,
+              39.75873
             ],
             [
-              -105.83307,
-              39.75745
+              -105.84217,
+              39.75864
             ],
             [
-              -105.83474,
-              39.75702
+              -105.84235,
+              39.75859
             ],
             [
-              -105.8356,
-              39.75679
+              -105.84251,
+              39.75855
             ],
             [
-              -105.83671,
-              39.75651
+              -105.84458,
+              39.75798
             ],
             [
-              -105.83813,
-              39.75614
+              -105.84473,
+              39.75832
             ],
             [
-              -105.8383,
-              39.75655
+              -105.84489,
+              39.75867
             ],
             [
-              -105.83847,
-              39.75692
+              -105.84246,
+              39.75929
             ],
             [
-              -105.83848,
-              39.75694
+              -105.84235,
+              39.75932
             ],
             [
-              -105.83848,
-              39.75695
+              -105.84003,
+              39.75991
             ],
             [
-              -105.83671,
-              39.75741
+              -105.8399,
+              39.75961
             ],
             [
-              -105.83596,
-              39.75761
-            ],
-            [
-              -105.8351,
-              39.75783
-            ],
-            [
-              -105.83344,
-              39.75826
-            ],
-            [
-              -105.83342,
-              39.75821
-            ],
-            [
-              -105.83327,
-              39.75789
-            ],
-            [
-              -105.83311,
-              39.75753
+              -105.83976,
+              39.75931
             ]
           ]
         ]
@@ -36671,7 +37055,7 @@
       }
     },
     {
-      "candidate_id": "08019-908438",
+      "candidate_id": "08019-907940",
       "account_number": "R017269",
       "parcel_number": "184125100616",
       "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
@@ -36691,83 +37075,63 @@
       "assessed_value": 19486260,
       "source_updated": "4/23/2026",
       "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017269",
-      "map_url": "https://www.google.com/maps?q=39.757279,-105.835510&t=k",
+      "map_url": "https://www.google.com/maps?q=39.758942,-105.842104&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.83311,
-              39.75753
+              -105.83976,
+              39.75931
             ],
             [
-              -105.83309,
-              39.75749
+              -105.84185,
+              39.75873
             ],
             [
-              -105.83307,
-              39.75745
+              -105.84217,
+              39.75864
             ],
             [
-              -105.83474,
-              39.75702
+              -105.84235,
+              39.75859
             ],
             [
-              -105.8356,
-              39.75679
+              -105.84251,
+              39.75855
             ],
             [
-              -105.83671,
-              39.75651
+              -105.84458,
+              39.75798
             ],
             [
-              -105.83813,
-              39.75614
+              -105.84473,
+              39.75832
             ],
             [
-              -105.8383,
-              39.75655
+              -105.84489,
+              39.75867
             ],
             [
-              -105.83847,
-              39.75692
+              -105.84246,
+              39.75929
             ],
             [
-              -105.83848,
-              39.75694
+              -105.84235,
+              39.75932
             ],
             [
-              -105.83848,
-              39.75695
+              -105.84003,
+              39.75991
             ],
             [
-              -105.83671,
-              39.75741
+              -105.8399,
+              39.75961
             ],
             [
-              -105.83596,
-              39.75761
-            ],
-            [
-              -105.8351,
-              39.75783
-            ],
-            [
-              -105.83344,
-              39.75826
-            ],
-            [
-              -105.83342,
-              39.75821
-            ],
-            [
-              -105.83327,
-              39.75789
-            ],
-            [
-              -105.83311,
-              39.75753
+              -105.83976,
+              39.75931
             ]
           ]
         ]
@@ -36899,370 +37263,6 @@
             [
               -105.82899,
               39.7605
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-907947",
-      "account_number": "R007783",
-      "parcel_number": "184125100616",
-      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 752.199,
-      "situs_address": "1746 JONES PASS RD",
-      "city": "EMPIRE",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "12",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 19486260,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R007783",
-      "map_url": "https://www.google.com/maps?q=39.756545,-105.841373&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.83848,
-              39.75695
-            ],
-            [
-              -105.8398,
-              39.75658
-            ],
-            [
-              -105.84014,
-              39.75649
-            ],
-            [
-              -105.84098,
-              39.75625
-            ],
-            [
-              -105.84234,
-              39.75587
-            ],
-            [
-              -105.84347,
-              39.75556
-            ],
-            [
-              -105.84364,
-              39.75593
-            ],
-            [
-              -105.84365,
-              39.75593
-            ],
-            [
-              -105.84365,
-              39.75594
-            ],
-            [
-              -105.84382,
-              39.75631
-            ],
-            [
-              -105.84329,
-              39.75646
-            ],
-            [
-              -105.84234,
-              39.75672
-            ],
-            [
-              -105.84132,
-              39.75701
-            ],
-            [
-              -105.84047,
-              39.75725
-            ],
-            [
-              -105.83882,
-              39.75771
-            ],
-            [
-              -105.83865,
-              39.75733
-            ],
-            [
-              -105.83848,
-              39.75695
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-907948",
-      "account_number": "R017269",
-      "parcel_number": "184125100616",
-      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 752.199,
-      "situs_address": "1746 JONES PASS RD",
-      "city": "EMPIRE",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "12",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 19486260,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017269",
-      "map_url": "https://www.google.com/maps?q=39.756545,-105.841373&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.83848,
-              39.75695
-            ],
-            [
-              -105.8398,
-              39.75658
-            ],
-            [
-              -105.84014,
-              39.75649
-            ],
-            [
-              -105.84098,
-              39.75625
-            ],
-            [
-              -105.84234,
-              39.75587
-            ],
-            [
-              -105.84347,
-              39.75556
-            ],
-            [
-              -105.84364,
-              39.75593
-            ],
-            [
-              -105.84365,
-              39.75593
-            ],
-            [
-              -105.84365,
-              39.75594
-            ],
-            [
-              -105.84382,
-              39.75631
-            ],
-            [
-              -105.84329,
-              39.75646
-            ],
-            [
-              -105.84234,
-              39.75672
-            ],
-            [
-              -105.84132,
-              39.75701
-            ],
-            [
-              -105.84047,
-              39.75725
-            ],
-            [
-              -105.83882,
-              39.75771
-            ],
-            [
-              -105.83865,
-              39.75733
-            ],
-            [
-              -105.83848,
-              39.75695
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-907939",
-      "account_number": "R007783",
-      "parcel_number": "184125100616",
-      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 752.199,
-      "situs_address": "1746 JONES PASS RD",
-      "city": "EMPIRE",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "12",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 19486260,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R007783",
-      "map_url": "https://www.google.com/maps?q=39.758942,-105.842104&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.83976,
-              39.75931
-            ],
-            [
-              -105.84185,
-              39.75873
-            ],
-            [
-              -105.84217,
-              39.75864
-            ],
-            [
-              -105.84235,
-              39.75859
-            ],
-            [
-              -105.84251,
-              39.75855
-            ],
-            [
-              -105.84458,
-              39.75798
-            ],
-            [
-              -105.84473,
-              39.75832
-            ],
-            [
-              -105.84489,
-              39.75867
-            ],
-            [
-              -105.84246,
-              39.75929
-            ],
-            [
-              -105.84235,
-              39.75932
-            ],
-            [
-              -105.84003,
-              39.75991
-            ],
-            [
-              -105.8399,
-              39.75961
-            ],
-            [
-              -105.83976,
-              39.75931
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-907940",
-      "account_number": "R017269",
-      "parcel_number": "184125100616",
-      "owner_name": "CLIMAX MOLYBDENUM-HENDERSON OPERATIONS",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 752.199,
-      "situs_address": "1746 JONES PASS RD",
-      "city": "EMPIRE",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "12",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 19486260,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017269",
-      "map_url": "https://www.google.com/maps?q=39.758942,-105.842104&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.83976,
-              39.75931
-            ],
-            [
-              -105.84185,
-              39.75873
-            ],
-            [
-              -105.84217,
-              39.75864
-            ],
-            [
-              -105.84235,
-              39.75859
-            ],
-            [
-              -105.84251,
-              39.75855
-            ],
-            [
-              -105.84458,
-              39.75798
-            ],
-            [
-              -105.84473,
-              39.75832
-            ],
-            [
-              -105.84489,
-              39.75867
-            ],
-            [
-              -105.84246,
-              39.75929
-            ],
-            [
-              -105.84235,
-              39.75932
-            ],
-            [
-              -105.84003,
-              39.75991
-            ],
-            [
-              -105.8399,
-              39.75961
-            ],
-            [
-              -105.83976,
-              39.75931
             ]
           ]
         ]
@@ -41219,6 +41219,53 @@
       }
     },
     {
+      "candidate_id": "08019-900324",
+      "account_number": "R162201",
+      "parcel_number": "195904300901",
+      "owner_name": "CLEAR CREEK COUNTY",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 550,
+      "situs_address": "Parcel 195904300901 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 4310,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R162201",
+      "map_url": "https://www.google.com/maps?q=39.732006,-105.670709&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.67079,
+              39.73216
+            ],
+            [
+              -105.67022,
+              39.73191
+            ],
+            [
+              -105.67103,
+              39.7318
+            ],
+            [
+              -105.67079,
+              39.73216
+            ]
+          ]
+        ]
+      }
+    },
+    {
       "candidate_id": "08019-886297",
       "account_number": "R162201",
       "parcel_number": "195904300901",
@@ -41294,7 +41341,7 @@
       }
     },
     {
-      "candidate_id": "08019-900324",
+      "candidate_id": "08019-900500",
       "account_number": "R162201",
       "parcel_number": "195904300901",
       "owner_name": "CLEAR CREEK COUNTY",
@@ -41314,27 +41361,121 @@
       "assessed_value": 4310,
       "source_updated": "4/23/2026",
       "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R162201",
-      "map_url": "https://www.google.com/maps?q=39.732006,-105.670709&t=k",
+      "map_url": "https://www.google.com/maps?q=39.729757,-105.674740&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.67079,
-              39.73216
+              -105.67495,
+              39.72983
             ],
             [
-              -105.67022,
-              39.73191
+              -105.6742,
+              39.72969
             ],
             [
-              -105.67103,
-              39.7318
+              -105.67485,
+              39.72967
             ],
             [
-              -105.67079,
-              39.73216
+              -105.67495,
+              39.72983
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-890087",
+      "account_number": "R162201",
+      "parcel_number": "195904300901",
+      "owner_name": "CLEAR CREEK COUNTY",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 550,
+      "situs_address": "Parcel 195904300901 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 4310,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R162201",
+      "map_url": "https://www.google.com/maps?q=39.724885,-105.668657&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.66821,
+              39.72418
+            ],
+            [
+              -105.6703,
+              39.72421
+            ],
+            [
+              -105.6679,
+              39.72697
+            ],
+            [
+              -105.66821,
+              39.72418
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-900518",
+      "account_number": "R162201",
+      "parcel_number": "195904300901",
+      "owner_name": "CLEAR CREEK COUNTY",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 550,
+      "situs_address": "Parcel 195904300901 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 4310,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R162201",
+      "map_url": "https://www.google.com/maps?q=39.729156,-105.681179&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.68162,
+              39.72917
+            ],
+            [
+              -105.6799,
+              39.7293
+            ],
+            [
+              -105.68157,
+              39.72899
+            ],
+            [
+              -105.68162,
+              39.72917
             ]
           ]
         ]
@@ -41408,7 +41549,7 @@
       }
     },
     {
-      "candidate_id": "08019-890087",
+      "candidate_id": "08019-900548",
       "account_number": "R162201",
       "parcel_number": "195904300901",
       "owner_name": "CLEAR CREEK COUNTY",
@@ -41428,74 +41569,27 @@
       "assessed_value": 4310,
       "source_updated": "4/23/2026",
       "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R162201",
-      "map_url": "https://www.google.com/maps?q=39.724885,-105.668657&t=k",
+      "map_url": "https://www.google.com/maps?q=39.728028,-105.682472&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.66821,
-              39.72418
+              -105.6827,
+              39.72807
             ],
             [
-              -105.6703,
-              39.72421
+              -105.68174,
+              39.72818
             ],
             [
-              -105.6679,
-              39.72697
+              -105.68275,
+              39.72779
             ],
             [
-              -105.66821,
-              39.72418
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-900500",
-      "account_number": "R162201",
-      "parcel_number": "195904300901",
-      "owner_name": "CLEAR CREEK COUNTY",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 550,
-      "situs_address": "Parcel 195904300901 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 4310,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R162201",
-      "map_url": "https://www.google.com/maps?q=39.729757,-105.674740&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.67495,
-              39.72983
-            ],
-            [
-              -105.6742,
-              39.72969
-            ],
-            [
-              -105.67485,
-              39.72967
-            ],
-            [
-              -105.67495,
-              39.72983
+              -105.6827,
+              39.72807
             ]
           ]
         ]
@@ -41761,53 +41855,6 @@
       }
     },
     {
-      "candidate_id": "08019-900518",
-      "account_number": "R162201",
-      "parcel_number": "195904300901",
-      "owner_name": "CLEAR CREEK COUNTY",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 550,
-      "situs_address": "Parcel 195904300901 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 4310,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R162201",
-      "map_url": "https://www.google.com/maps?q=39.729156,-105.681179&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.68162,
-              39.72917
-            ],
-            [
-              -105.6799,
-              39.7293
-            ],
-            [
-              -105.68157,
-              39.72899
-            ],
-            [
-              -105.68162,
-              39.72917
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "candidate_id": "08019-890833",
       "account_number": "R162201",
       "parcel_number": "195904300901",
@@ -41857,53 +41904,6 @@
             [
               -105.68207,
               39.73841
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-900548",
-      "account_number": "R162201",
-      "parcel_number": "195904300901",
-      "owner_name": "CLEAR CREEK COUNTY",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 550,
-      "situs_address": "Parcel 195904300901 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 4310,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R162201",
-      "map_url": "https://www.google.com/maps?q=39.728028,-105.682472&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.6827,
-              39.72807
-            ],
-            [
-              -105.68174,
-              39.72818
-            ],
-            [
-              -105.68275,
-              39.72779
-            ],
-            [
-              -105.6827,
-              39.72807
             ]
           ]
         ]
@@ -58710,6 +58710,109 @@
       }
     },
     {
+      "candidate_id": "08019-895864",
+      "account_number": "R009890",
+      "parcel_number": "195913400001",
+      "owner_name": "MALLORN LLC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 160,
+      "situs_address": "620 CASCADE CREEK RD",
+      "city": "IDAHO SPRINGS",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "11",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 193860,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R009890",
+      "map_url": "https://www.google.com/maps?q=39.702608,-105.619150&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.61483,
+              39.7052
+            ],
+            [
+              -105.61484,
+              39.70294
+            ],
+            [
+              -105.61484,
+              39.70281
+            ],
+            [
+              -105.61482,
+              39.70003
+            ],
+            [
+              -105.61482,
+              39.69957
+            ],
+            [
+              -105.61628,
+              39.69956
+            ],
+            [
+              -105.61666,
+              39.69956
+            ],
+            [
+              -105.62041,
+              39.69954
+            ],
+            [
+              -105.62415,
+              39.69952
+            ],
+            [
+              -105.6279,
+              39.6995
+            ],
+            [
+              -105.62904,
+              39.6995
+            ],
+            [
+              -105.62888,
+              39.70314
+            ],
+            [
+              -105.61951,
+              39.7033
+            ],
+            [
+              -105.61945,
+              39.70674
+            ],
+            [
+              -105.61944,
+              39.70691
+            ],
+            [
+              -105.61919,
+              39.70691
+            ],
+            [
+              -105.61481,
+              39.70698
+            ],
+            [
+              -105.61483,
+              39.7052
+            ]
+          ]
+        ]
+      }
+    },
+    {
       "candidate_id": "08019-886992",
       "account_number": "R014405",
       "parcel_number": "208535100448",
@@ -58777,7 +58880,7 @@
       }
     },
     {
-      "candidate_id": "08019-895864",
+      "candidate_id": "08019-895865",
       "account_number": "R009890",
       "parcel_number": "195913400001",
       "owner_name": "MALLORN LLC",
@@ -59107,103 +59210,51 @@
       }
     },
     {
-      "candidate_id": "08019-895865",
-      "account_number": "R009890",
-      "parcel_number": "195913400001",
-      "owner_name": "MALLORN LLC",
+      "candidate_id": "08019-897050",
+      "account_number": "R010639",
+      "parcel_number": "195927300003",
+      "owner_name": "LAKE EDITH IMP CO",
       "secondary_owner": "",
       "county": "Clear Creek",
       "state": "CO",
       "acres": 160,
-      "situs_address": "620 CASCADE CREEK RD",
+      "situs_address": "2909 WEST CHICAGO CREEK RD",
       "city": "IDAHO SPRINGS",
       "zoning_code": "",
       "zoning_description": "",
       "land_use_code": "",
-      "land_use_description": "11",
+      "land_use_description": "10",
       "sale_date": "",
       "sale_price": 0,
       "appraised_value": 0,
-      "assessed_value": 193860,
+      "assessed_value": 23750,
       "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R009890",
-      "map_url": "https://www.google.com/maps?q=39.702608,-105.619150&t=k",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R010639",
+      "map_url": "https://www.google.com/maps?q=39.671419,-105.668480&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.61483,
-              39.7052
+              -105.66842,
+              39.67141
             ],
             [
-              -105.61484,
-              39.70294
+              -105.66848,
+              39.67136
             ],
             [
-              -105.61484,
-              39.70281
+              -105.66857,
+              39.67144
             ],
             [
-              -105.61482,
-              39.70003
+              -105.66852,
+              39.67147
             ],
             [
-              -105.61482,
-              39.69957
-            ],
-            [
-              -105.61628,
-              39.69956
-            ],
-            [
-              -105.61666,
-              39.69956
-            ],
-            [
-              -105.62041,
-              39.69954
-            ],
-            [
-              -105.62415,
-              39.69952
-            ],
-            [
-              -105.6279,
-              39.6995
-            ],
-            [
-              -105.62904,
-              39.6995
-            ],
-            [
-              -105.62888,
-              39.70314
-            ],
-            [
-              -105.61951,
-              39.7033
-            ],
-            [
-              -105.61945,
-              39.70674
-            ],
-            [
-              -105.61944,
-              39.70691
-            ],
-            [
-              -105.61919,
-              39.70691
-            ],
-            [
-              -105.61481,
-              39.70698
-            ],
-            [
-              -105.61483,
-              39.7052
+              -105.66842,
+              39.67141
             ]
           ]
         ]
@@ -59437,7 +59488,7 @@
       }
     },
     {
-      "candidate_id": "08019-897050",
+      "candidate_id": "08019-897056",
       "account_number": "R010639",
       "parcel_number": "195927300003",
       "owner_name": "LAKE EDITH IMP CO",
@@ -59457,31 +59508,31 @@
       "assessed_value": 23750,
       "source_updated": "4/23/2026",
       "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R010639",
-      "map_url": "https://www.google.com/maps?q=39.671419,-105.668480&t=k",
+      "map_url": "https://www.google.com/maps?q=39.671309,-105.668136&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.66842,
-              39.67141
+              -105.66809,
+              39.67126
             ],
             [
-              -105.66848,
-              39.67136
+              -105.66817,
+              39.67125
             ],
             [
-              -105.66857,
-              39.67144
+              -105.66821,
+              39.67137
             ],
             [
-              -105.66852,
-              39.67147
+              -105.66812,
+              39.6714
             ],
             [
-              -105.66842,
-              39.67141
+              -105.66809,
+              39.67126
             ]
           ]
         ]
@@ -59625,57 +59676,6 @@
             [
               -105.73107,
               39.60613
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-897056",
-      "account_number": "R010639",
-      "parcel_number": "195927300003",
-      "owner_name": "LAKE EDITH IMP CO",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 160,
-      "situs_address": "2909 WEST CHICAGO CREEK RD",
-      "city": "IDAHO SPRINGS",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "10",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 23750,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R010639",
-      "map_url": "https://www.google.com/maps?q=39.671309,-105.668136&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.66809,
-              39.67126
-            ],
-            [
-              -105.66817,
-              39.67125
-            ],
-            [
-              -105.66821,
-              39.67137
-            ],
-            [
-              -105.66812,
-              39.6714
-            ],
-            [
-              -105.66809,
-              39.67126
             ]
           ]
         ]
@@ -66120,85 +66120,6 @@
       }
     },
     {
-      "candidate_id": "08019-907577",
-      "account_number": "R017384",
-      "parcel_number": "183334100501",
-      "owner_name": "MARTIN MARIETTA MATERIALS REAL ESTATE INVESTMENTS INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 129.005,
-      "situs_address": "33501 US 6",
-      "city": "IDAHO SPRINGS",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "12",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 529910,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017384",
-      "map_url": "https://www.google.com/maps?q=39.746184,-105.434061&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.43382,
-              39.74561
-            ],
-            [
-              -105.43435,
-              39.74598
-            ],
-            [
-              -105.43431,
-              39.74602
-            ],
-            [
-              -105.43426,
-              39.74607
-            ],
-            [
-              -105.4342,
-              39.74612
-            ],
-            [
-              -105.43414,
-              39.74623
-            ],
-            [
-              -105.43411,
-              39.74632
-            ],
-            [
-              -105.43405,
-              39.74643
-            ],
-            [
-              -105.43398,
-              39.74652
-            ],
-            [
-              -105.43389,
-              39.74661
-            ],
-            [
-              -105.43382,
-              39.7467
-            ],
-            [
-              -105.43382,
-              39.74561
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "candidate_id": "08019-889805",
       "account_number": "R017384",
       "parcel_number": "183334100501",
@@ -66332,6 +66253,85 @@
             [
               -105.4228,
               39.75142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-907577",
+      "account_number": "R017384",
+      "parcel_number": "183334100501",
+      "owner_name": "MARTIN MARIETTA MATERIALS REAL ESTATE INVESTMENTS INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 129.005,
+      "situs_address": "33501 US 6",
+      "city": "IDAHO SPRINGS",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "12",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 529910,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R017384",
+      "map_url": "https://www.google.com/maps?q=39.746184,-105.434061&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.43382,
+              39.74561
+            ],
+            [
+              -105.43435,
+              39.74598
+            ],
+            [
+              -105.43431,
+              39.74602
+            ],
+            [
+              -105.43426,
+              39.74607
+            ],
+            [
+              -105.4342,
+              39.74612
+            ],
+            [
+              -105.43414,
+              39.74623
+            ],
+            [
+              -105.43411,
+              39.74632
+            ],
+            [
+              -105.43405,
+              39.74643
+            ],
+            [
+              -105.43398,
+              39.74652
+            ],
+            [
+              -105.43389,
+              39.74661
+            ],
+            [
+              -105.43382,
+              39.7467
+            ],
+            [
+              -105.43382,
+              39.74561
             ]
           ]
         ]
@@ -67752,69 +67752,6 @@
       }
     },
     {
-      "candidate_id": "08019-888910",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.703034,-105.701934&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.70184,
-              39.70316
-            ],
-            [
-              -105.70184,
-              39.70303
-            ],
-            [
-              -105.7019,
-              39.70288
-            ],
-            [
-              -105.70198,
-              39.7029
-            ],
-            [
-              -105.70207,
-              39.70292
-            ],
-            [
-              -105.70202,
-              39.70304
-            ],
-            [
-              -105.70197,
-              39.70318
-            ],
-            [
-              -105.70184,
-              39.70316
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "candidate_id": "08019-894640",
       "account_number": "R015334",
       "parcel_number": "195919400900",
@@ -67906,57 +67843,6 @@
       }
     },
     {
-      "candidate_id": "08019-888912",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702880,-105.702481&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.70247,
-              39.70283
-            ],
-            [
-              -105.7026,
-              39.70286
-            ],
-            [
-              -105.70242,
-              39.70298
-            ],
-            [
-              -105.70244,
-              39.7029
-            ],
-            [
-              -105.70247,
-              39.70283
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "candidate_id": "08019-897074",
       "account_number": "R015334",
       "parcel_number": "195919400900",
@@ -68010,6 +67896,462 @@
             [
               -105.70145,
               39.7027
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-888910",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.703034,-105.701934&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.70184,
+              39.70316
+            ],
+            [
+              -105.70184,
+              39.70303
+            ],
+            [
+              -105.7019,
+              39.70288
+            ],
+            [
+              -105.70198,
+              39.7029
+            ],
+            [
+              -105.70207,
+              39.70292
+            ],
+            [
+              -105.70202,
+              39.70304
+            ],
+            [
+              -105.70197,
+              39.70318
+            ],
+            [
+              -105.70184,
+              39.70316
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-897076",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702649,-105.701359&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.70127,
+              39.70269
+            ],
+            [
+              -105.70129,
+              39.70262
+            ],
+            [
+              -105.70131,
+              39.70257
+            ],
+            [
+              -105.70148,
+              39.70261
+            ],
+            [
+              -105.70147,
+              39.70265
+            ],
+            [
+              -105.70145,
+              39.7027
+            ],
+            [
+              -105.70134,
+              39.70266
+            ],
+            [
+              -105.70127,
+              39.70269
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-894642",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702395,-105.696863&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69675,
+              39.70242
+            ],
+            [
+              -105.69686,
+              39.70236
+            ],
+            [
+              -105.69697,
+              39.70231
+            ],
+            [
+              -105.69694,
+              39.70239
+            ],
+            [
+              -105.69691,
+              39.70246
+            ],
+            [
+              -105.69675,
+              39.70242
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-897079",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702658,-105.701186&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.70108,
+              39.7027
+            ],
+            [
+              -105.70114,
+              39.70253
+            ],
+            [
+              -105.70131,
+              39.70257
+            ],
+            [
+              -105.70129,
+              39.70262
+            ],
+            [
+              -105.70127,
+              39.70269
+            ],
+            [
+              -105.70119,
+              39.70273
+            ],
+            [
+              -105.70113,
+              39.70271
+            ],
+            [
+              -105.70108,
+              39.7027
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-888912",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702880,-105.702481&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.70247,
+              39.70283
+            ],
+            [
+              -105.7026,
+              39.70286
+            ],
+            [
+              -105.70242,
+              39.70298
+            ],
+            [
+              -105.70244,
+              39.7029
+            ],
+            [
+              -105.70247,
+              39.70283
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-897082",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702731,-105.701104&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.70108,
+              39.7027
+            ],
+            [
+              -105.70113,
+              39.70271
+            ],
+            [
+              -105.70119,
+              39.70273
+            ],
+            [
+              -105.70104,
+              39.70281
+            ],
+            [
+              -105.70108,
+              39.7027
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-894644",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702177,-105.696855&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69684,
+              39.70216
+            ],
+            [
+              -105.69687,
+              39.70217
+            ],
+            [
+              -105.69691,
+              39.70218
+            ],
+            [
+              -105.69682,
+              39.70222
+            ],
+            [
+              -105.69684,
+              39.70216
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-896869",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702179,-105.698152&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69808,
+              39.70219
+            ],
+            [
+              -105.69813,
+              39.70205
+            ],
+            [
+              -105.69822,
+              39.70207
+            ],
+            [
+              -105.6983,
+              39.70209
+            ],
+            [
+              -105.69821,
+              39.70235
+            ],
+            [
+              -105.69804,
+              39.70231
+            ],
+            [
+              -105.69808,
+              39.70219
             ]
           ]
         ]
@@ -68083,958 +68425,6 @@
       }
     },
     {
-      "candidate_id": "08019-894642",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702395,-105.696863&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69675,
-              39.70242
-            ],
-            [
-              -105.69686,
-              39.70236
-            ],
-            [
-              -105.69697,
-              39.70231
-            ],
-            [
-              -105.69694,
-              39.70239
-            ],
-            [
-              -105.69691,
-              39.70246
-            ],
-            [
-              -105.69675,
-              39.70242
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-888916",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702874,-105.702166&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.70207,
-              39.70292
-            ],
-            [
-              -105.7021,
-              39.70284
-            ],
-            [
-              -105.70213,
-              39.70275
-            ],
-            [
-              -105.7023,
-              39.70279
-            ],
-            [
-              -105.70227,
-              39.70287
-            ],
-            [
-              -105.70224,
-              39.70296
-            ],
-            [
-              -105.70215,
-              39.70294
-            ],
-            [
-              -105.70207,
-              39.70292
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-897076",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702649,-105.701359&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.70127,
-              39.70269
-            ],
-            [
-              -105.70129,
-              39.70262
-            ],
-            [
-              -105.70131,
-              39.70257
-            ],
-            [
-              -105.70148,
-              39.70261
-            ],
-            [
-              -105.70147,
-              39.70265
-            ],
-            [
-              -105.70145,
-              39.7027
-            ],
-            [
-              -105.70134,
-              39.70266
-            ],
-            [
-              -105.70127,
-              39.70269
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-888918",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702842,-105.702004&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.7019,
-              39.70288
-            ],
-            [
-              -105.70196,
-              39.70271
-            ],
-            [
-              -105.70213,
-              39.70275
-            ],
-            [
-              -105.7021,
-              39.70284
-            ],
-            [
-              -105.70207,
-              39.70292
-            ],
-            [
-              -105.70198,
-              39.7029
-            ],
-            [
-              -105.7019,
-              39.70288
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-894644",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702177,-105.696855&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69684,
-              39.70216
-            ],
-            [
-              -105.69687,
-              39.70217
-            ],
-            [
-              -105.69691,
-              39.70218
-            ],
-            [
-              -105.69682,
-              39.70222
-            ],
-            [
-              -105.69684,
-              39.70216
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-888921",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.703015,-105.702262&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.70224,
-              39.70296
-            ],
-            [
-              -105.70232,
-              39.70297
-            ],
-            [
-              -105.7024,
-              39.70299
-            ],
-            [
-              -105.70217,
-              39.70316
-            ],
-            [
-              -105.70221,
-              39.70305
-            ],
-            [
-              -105.70224,
-              39.70296
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-897079",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702658,-105.701186&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.70108,
-              39.7027
-            ],
-            [
-              -105.70114,
-              39.70253
-            ],
-            [
-              -105.70131,
-              39.70257
-            ],
-            [
-              -105.70129,
-              39.70262
-            ],
-            [
-              -105.70127,
-              39.70269
-            ],
-            [
-              -105.70119,
-              39.70273
-            ],
-            [
-              -105.70113,
-              39.70271
-            ],
-            [
-              -105.70108,
-              39.7027
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-888904",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.701848,-105.698046&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69802,
-              39.70185
-            ],
-            [
-              -105.69803,
-              39.70184
-            ],
-            [
-              -105.69804,
-              39.70184
-            ],
-            [
-              -105.69815,
-              39.70187
-            ],
-            [
-              -105.69802,
-              39.70185
-            ],
-            [
-              -105.69802,
-              39.70185
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-894646",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702154,-105.696887&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69684,
-              39.70216
-            ],
-            [
-              -105.69686,
-              39.70211
-            ],
-            [
-              -105.69698,
-              39.70214
-            ],
-            [
-              -105.69692,
-              39.70217
-            ],
-            [
-              -105.69691,
-              39.70218
-            ],
-            [
-              -105.69687,
-              39.70217
-            ],
-            [
-              -105.69684,
-              39.70216
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-888908",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.703071,-105.702099&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.70197,
-              39.70318
-            ],
-            [
-              -105.70202,
-              39.70304
-            ],
-            [
-              -105.70207,
-              39.70292
-            ],
-            [
-              -105.70215,
-              39.70294
-            ],
-            [
-              -105.70224,
-              39.70296
-            ],
-            [
-              -105.70221,
-              39.70305
-            ],
-            [
-              -105.70217,
-              39.70316
-            ],
-            [
-              -105.70209,
-              39.70321
-            ],
-            [
-              -105.70197,
-              39.70318
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-897082",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702731,-105.701104&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.70108,
-              39.7027
-            ],
-            [
-              -105.70113,
-              39.70271
-            ],
-            [
-              -105.70119,
-              39.70273
-            ],
-            [
-              -105.70104,
-              39.70281
-            ],
-            [
-              -105.70108,
-              39.7027
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-888973",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702265,-105.699549&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69947,
-              39.70224
-            ],
-            [
-              -105.69949,
-              39.70217
-            ],
-            [
-              -105.69964,
-              39.7022
-            ],
-            [
-              -105.69967,
-              39.7022
-            ],
-            [
-              -105.69964,
-              39.70228
-            ],
-            [
-              -105.69961,
-              39.70237
-            ],
-            [
-              -105.69952,
-              39.70235
-            ],
-            [
-              -105.69943,
-              39.70233
-            ],
-            [
-              -105.69947,
-              39.70224
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-894648",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702229,-105.697222&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69718,
-              39.70224
-            ],
-            [
-              -105.69715,
-              39.70223
-            ],
-            [
-              -105.69713,
-              39.70222
-            ],
-            [
-              -105.69717,
-              39.7022
-            ],
-            [
-              -105.6972,
-              39.70218
-            ],
-            [
-              -105.69737,
-              39.70222
-            ],
-            [
-              -105.69735,
-              39.70227
-            ],
-            [
-              -105.69726,
-              39.70225
-            ],
-            [
-              -105.69718,
-              39.70224
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-888970",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702148,-105.699050&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69899,
-              39.70214
-            ],
-            [
-              -105.69902,
-              39.70206
-            ],
-            [
-              -105.69903,
-              39.70206
-            ],
-            [
-              -105.69903,
-              39.70206
-            ],
-            [
-              -105.69919,
-              39.7021
-            ],
-            [
-              -105.69916,
-              39.70217
-            ],
-            [
-              -105.69912,
-              39.70227
-            ],
-            [
-              -105.69903,
-              39.70225
-            ],
-            [
-              -105.69895,
-              39.70223
-            ],
-            [
-              -105.69899,
-              39.70214
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-896869",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702179,-105.698152&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69808,
-              39.70219
-            ],
-            [
-              -105.69813,
-              39.70205
-            ],
-            [
-              -105.69822,
-              39.70207
-            ],
-            [
-              -105.6983,
-              39.70209
-            ],
-            [
-              -105.69821,
-              39.70235
-            ],
-            [
-              -105.69804,
-              39.70231
-            ],
-            [
-              -105.69808,
-              39.70219
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-894663",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.703305,-105.698324&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69827,
-              39.70331
-            ],
-            [
-              -105.69839,
-              39.70327
-            ],
-            [
-              -105.69837,
-              39.70333
-            ],
-            [
-              -105.69827,
-              39.70331
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "candidate_id": "08019-896872",
       "account_number": "R015334",
       "parcel_number": "195919400900",
@@ -69102,7 +68492,7 @@
       }
     },
     {
-      "candidate_id": "08019-894631",
+      "candidate_id": "08019-894646",
       "account_number": "R015334",
       "parcel_number": "195919400900",
       "owner_name": "HISTORIC GEORGETOWN INC",
@@ -69122,47 +68512,39 @@
       "assessed_value": 6590,
       "source_updated": "4/23/2026",
       "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702401,-105.697202&t=k",
+      "map_url": "https://www.google.com/maps?q=39.702154,-105.696887&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.69708,
-              39.7025
+              -105.69684,
+              39.70216
             ],
             [
-              -105.69713,
-              39.70238
+              -105.69686,
+              39.70211
             ],
             [
-              -105.69718,
-              39.70224
+              -105.69698,
+              39.70214
             ],
             [
-              -105.69726,
-              39.70225
+              -105.69692,
+              39.70217
             ],
             [
-              -105.69735,
-              39.70227
+              -105.69691,
+              39.70218
             ],
             [
-              -105.6973,
-              39.70241
+              -105.69687,
+              39.70217
             ],
             [
-              -105.69725,
-              39.70254
-            ],
-            [
-              -105.69717,
-              39.70252
-            ],
-            [
-              -105.69708,
-              39.7025
+              -105.69684,
+              39.70216
             ]
           ]
         ]
@@ -69224,7 +68606,7 @@
       }
     },
     {
-      "candidate_id": "08019-894632",
+      "candidate_id": "08019-888916",
       "account_number": "R015334",
       "parcel_number": "195919400900",
       "owner_name": "HISTORIC GEORGETOWN INC",
@@ -69244,51 +68626,43 @@
       "assessed_value": 6590,
       "source_updated": "4/23/2026",
       "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702347,-105.697043&t=k",
+      "map_url": "https://www.google.com/maps?q=39.702874,-105.702166&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.69691,
-              39.70246
+              -105.70207,
+              39.70292
             ],
             [
-              -105.69694,
-              39.70239
+              -105.7021,
+              39.70284
             ],
             [
-              -105.69697,
-              39.70231
+              -105.70213,
+              39.70275
             ],
             [
-              -105.69702,
-              39.70228
+              -105.7023,
+              39.70279
             ],
             [
-              -105.69713,
-              39.70222
+              -105.70227,
+              39.70287
             ],
             [
-              -105.69715,
-              39.70223
+              -105.70224,
+              39.70296
             ],
             [
-              -105.69718,
-              39.70224
+              -105.70215,
+              39.70294
             ],
             [
-              -105.69713,
-              39.70238
-            ],
-            [
-              -105.69708,
-              39.7025
-            ],
-            [
-              -105.69691,
-              39.70246
+              -105.70207,
+              39.70292
             ]
           ]
         ]
@@ -69368,6 +68742,1050 @@
             [
               -105.69743,
               39.7019
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-894648",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702229,-105.697222&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69718,
+              39.70224
+            ],
+            [
+              -105.69715,
+              39.70223
+            ],
+            [
+              -105.69713,
+              39.70222
+            ],
+            [
+              -105.69717,
+              39.7022
+            ],
+            [
+              -105.6972,
+              39.70218
+            ],
+            [
+              -105.69737,
+              39.70222
+            ],
+            [
+              -105.69735,
+              39.70227
+            ],
+            [
+              -105.69726,
+              39.70225
+            ],
+            [
+              -105.69718,
+              39.70224
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-896881",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.701840,-105.697934&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69784,
+              39.70184
+            ],
+            [
+              -105.69785,
+              39.7018
+            ],
+            [
+              -105.69803,
+              39.70184
+            ],
+            [
+              -105.69802,
+              39.70185
+            ],
+            [
+              -105.69802,
+              39.70185
+            ],
+            [
+              -105.698,
+              39.70185
+            ],
+            [
+              -105.69797,
+              39.70185
+            ],
+            [
+              -105.69795,
+              39.70185
+            ],
+            [
+              -105.69794,
+              39.70184
+            ],
+            [
+              -105.69792,
+              39.70184
+            ],
+            [
+              -105.69789,
+              39.70184
+            ],
+            [
+              -105.69786,
+              39.70184
+            ],
+            [
+              -105.69784,
+              39.70184
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-888918",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702842,-105.702004&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.7019,
+              39.70288
+            ],
+            [
+              -105.70196,
+              39.70271
+            ],
+            [
+              -105.70213,
+              39.70275
+            ],
+            [
+              -105.7021,
+              39.70284
+            ],
+            [
+              -105.70207,
+              39.70292
+            ],
+            [
+              -105.70198,
+              39.7029
+            ],
+            [
+              -105.7019,
+              39.70288
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-896884",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702037,-105.698103&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69807,
+              39.70204
+            ],
+            [
+              -105.69807,
+              39.70202
+            ],
+            [
+              -105.69814,
+              39.70203
+            ],
+            [
+              -105.69814,
+              39.70204
+            ],
+            [
+              -105.69813,
+              39.70205
+            ],
+            [
+              -105.6981,
+              39.70204
+            ],
+            [
+              -105.69807,
+              39.70204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-894663",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.703305,-105.698324&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69827,
+              39.70331
+            ],
+            [
+              -105.69839,
+              39.70327
+            ],
+            [
+              -105.69837,
+              39.70333
+            ],
+            [
+              -105.69827,
+              39.70331
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-896887",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702052,-105.698199&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69814,
+              39.70203
+            ],
+            [
+              -105.69832,
+              39.70205
+            ],
+            [
+              -105.6983,
+              39.70209
+            ],
+            [
+              -105.69822,
+              39.70207
+            ],
+            [
+              -105.69813,
+              39.70205
+            ],
+            [
+              -105.69814,
+              39.70204
+            ],
+            [
+              -105.69814,
+              39.70203
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-888921",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.703015,-105.702262&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.70224,
+              39.70296
+            ],
+            [
+              -105.70232,
+              39.70297
+            ],
+            [
+              -105.7024,
+              39.70299
+            ],
+            [
+              -105.70217,
+              39.70316
+            ],
+            [
+              -105.70221,
+              39.70305
+            ],
+            [
+              -105.70224,
+              39.70296
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-896936",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702469,-105.699454&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69933,
+              39.7024
+            ],
+            [
+              -105.69943,
+              39.70215
+            ],
+            [
+              -105.69949,
+              39.70217
+            ],
+            [
+              -105.69947,
+              39.70224
+            ],
+            [
+              -105.69943,
+              39.70233
+            ],
+            [
+              -105.69939,
+              39.70245
+            ],
+            [
+              -105.69934,
+              39.7026
+            ],
+            [
+              -105.69951,
+              39.70264
+            ],
+            [
+              -105.69959,
+              39.70266
+            ],
+            [
+              -105.69968,
+              39.70268
+            ],
+            [
+              -105.69966,
+              39.70273
+            ],
+            [
+              -105.69925,
+              39.70264
+            ],
+            [
+              -105.69933,
+              39.7024
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-894631",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702401,-105.697202&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69708,
+              39.7025
+            ],
+            [
+              -105.69713,
+              39.70238
+            ],
+            [
+              -105.69718,
+              39.70224
+            ],
+            [
+              -105.69726,
+              39.70225
+            ],
+            [
+              -105.69735,
+              39.70227
+            ],
+            [
+              -105.6973,
+              39.70241
+            ],
+            [
+              -105.69725,
+              39.70254
+            ],
+            [
+              -105.69717,
+              39.70252
+            ],
+            [
+              -105.69708,
+              39.7025
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-896939",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702516,-105.699621&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69956,
+              39.70249
+            ],
+            [
+              -105.69961,
+              39.70237
+            ],
+            [
+              -105.69969,
+              39.70239
+            ],
+            [
+              -105.69978,
+              39.70241
+            ],
+            [
+              -105.69968,
+              39.70268
+            ],
+            [
+              -105.69959,
+              39.70266
+            ],
+            [
+              -105.69951,
+              39.70264
+            ],
+            [
+              -105.69956,
+              39.70249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-888904",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.701848,-105.698046&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69802,
+              39.70185
+            ],
+            [
+              -105.69803,
+              39.70184
+            ],
+            [
+              -105.69804,
+              39.70184
+            ],
+            [
+              -105.69815,
+              39.70187
+            ],
+            [
+              -105.69802,
+              39.70185
+            ],
+            [
+              -105.69802,
+              39.70185
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-896942",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702462,-105.699468&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69939,
+              39.70245
+            ],
+            [
+              -105.69943,
+              39.70233
+            ],
+            [
+              -105.69952,
+              39.70235
+            ],
+            [
+              -105.69961,
+              39.70237
+            ],
+            [
+              -105.69956,
+              39.70249
+            ],
+            [
+              -105.69951,
+              39.70264
+            ],
+            [
+              -105.69934,
+              39.7026
+            ],
+            [
+              -105.69939,
+              39.70245
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-894632",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702347,-105.697043&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69691,
+              39.70246
+            ],
+            [
+              -105.69694,
+              39.70239
+            ],
+            [
+              -105.69697,
+              39.70231
+            ],
+            [
+              -105.69702,
+              39.70228
+            ],
+            [
+              -105.69713,
+              39.70222
+            ],
+            [
+              -105.69715,
+              39.70223
+            ],
+            [
+              -105.69718,
+              39.70224
+            ],
+            [
+              -105.69713,
+              39.70238
+            ],
+            [
+              -105.69708,
+              39.7025
+            ],
+            [
+              -105.69691,
+              39.70246
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-896945",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702422,-105.699150&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69884,
+              39.70255
+            ],
+            [
+              -105.69886,
+              39.70249
+            ],
+            [
+              -105.69895,
+              39.70251
+            ],
+            [
+              -105.69903,
+              39.70253
+            ],
+            [
+              -105.6992,
+              39.70257
+            ],
+            [
+              -105.69924,
+              39.70244
+            ],
+            [
+              -105.6993,
+              39.7023
+            ],
+            [
+              -105.69933,
+              39.70221
+            ],
+            [
+              -105.69936,
+              39.70214
+            ],
+            [
+              -105.69943,
+              39.70215
+            ],
+            [
+              -105.69933,
+              39.7024
+            ],
+            [
+              -105.69925,
+              39.70264
+            ],
+            [
+              -105.69884,
+              39.70255
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-888908",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.703071,-105.702099&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.70197,
+              39.70318
+            ],
+            [
+              -105.70202,
+              39.70304
+            ],
+            [
+              -105.70207,
+              39.70292
+            ],
+            [
+              -105.70215,
+              39.70294
+            ],
+            [
+              -105.70224,
+              39.70296
+            ],
+            [
+              -105.70221,
+              39.70305
+            ],
+            [
+              -105.70217,
+              39.70316
+            ],
+            [
+              -105.70209,
+              39.70321
+            ],
+            [
+              -105.70197,
+              39.70318
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-896948",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702397,-105.699157&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69908,
+              39.70239
+            ],
+            [
+              -105.69912,
+              39.70227
+            ],
+            [
+              -105.6992,
+              39.70228
+            ],
+            [
+              -105.6993,
+              39.7023
+            ],
+            [
+              -105.69924,
+              39.70244
+            ],
+            [
+              -105.6992,
+              39.70257
+            ],
+            [
+              -105.69903,
+              39.70253
+            ],
+            [
+              -105.69908,
+              39.70239
             ]
           ]
         ]
@@ -69457,7 +69875,7 @@
       }
     },
     {
-      "candidate_id": "08019-896881",
+      "candidate_id": "08019-896951",
       "account_number": "R015334",
       "parcel_number": "195919400900",
       "owner_name": "HISTORIC GEORGETOWN INC",
@@ -69477,63 +69895,169 @@
       "assessed_value": 6590,
       "source_updated": "4/23/2026",
       "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.701840,-105.697934&t=k",
+      "map_url": "https://www.google.com/maps?q=39.702401,-105.700175&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.69784,
-              39.70184
+              -105.70016,
+              39.70238
             ],
             [
-              -105.69785,
-              39.7018
+              -105.70018,
+              39.70232
             ],
             [
-              -105.69803,
-              39.70184
+              -105.70025,
+              39.70233
             ],
             [
-              -105.69802,
-              39.70185
+              -105.70019,
+              39.7025
             ],
             [
-              -105.69802,
-              39.70185
+              -105.70012,
+              39.70248
             ],
             [
-              -105.698,
-              39.70185
+              -105.70016,
+              39.70238
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-888973",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702265,-105.699549&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69947,
+              39.70224
             ],
             [
-              -105.69797,
-              39.70185
+              -105.69949,
+              39.70217
             ],
             [
-              -105.69795,
-              39.70185
+              -105.69964,
+              39.7022
             ],
             [
-              -105.69794,
-              39.70184
+              -105.69967,
+              39.7022
             ],
             [
-              -105.69792,
-              39.70184
+              -105.69964,
+              39.70228
             ],
             [
-              -105.69789,
-              39.70184
+              -105.69961,
+              39.70237
             ],
             [
-              -105.69786,
-              39.70184
+              -105.69952,
+              39.70235
             ],
             [
-              -105.69784,
-              39.70184
+              -105.69943,
+              39.70233
+            ],
+            [
+              -105.69947,
+              39.70224
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-896954",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702392,-105.698976&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69886,
+              39.70249
+            ],
+            [
+              -105.6989,
+              39.70236
+            ],
+            [
+              -105.69895,
+              39.70223
+            ],
+            [
+              -105.69903,
+              39.70225
+            ],
+            [
+              -105.69912,
+              39.70227
+            ],
+            [
+              -105.69908,
+              39.70239
+            ],
+            [
+              -105.69903,
+              39.70253
+            ],
+            [
+              -105.69895,
+              39.70251
+            ],
+            [
+              -105.69886,
+              39.70249
             ]
           ]
         ]
@@ -69635,7 +70159,7 @@
       }
     },
     {
-      "candidate_id": "08019-896884",
+      "candidate_id": "08019-896957",
       "account_number": "R015334",
       "parcel_number": "195919400900",
       "owner_name": "HISTORIC GEORGETOWN INC",
@@ -69655,39 +70179,169 @@
       "assessed_value": 6590,
       "source_updated": "4/23/2026",
       "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702037,-105.698103&t=k",
+      "map_url": "https://www.google.com/maps?q=39.702376,-105.700054&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.69807,
-              39.70204
+              -105.69998,
+              39.70236
             ],
             [
-              -105.69807,
-              39.70202
+              -105.70001,
+              39.70228
             ],
             [
-              -105.69814,
-              39.70203
+              -105.70018,
+              39.70232
             ],
             [
-              -105.69814,
-              39.70204
+              -105.70016,
+              39.70238
             ],
             [
-              -105.69813,
-              39.70205
+              -105.70012,
+              39.70248
             ],
             [
-              -105.6981,
-              39.70204
+              -105.69995,
+              39.70245
             ],
             [
-              -105.69807,
-              39.70204
+              -105.69998,
+              39.70236
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-888970",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702148,-105.699050&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69899,
+              39.70214
+            ],
+            [
+              -105.69902,
+              39.70206
+            ],
+            [
+              -105.69903,
+              39.70206
+            ],
+            [
+              -105.69903,
+              39.70206
+            ],
+            [
+              -105.69919,
+              39.7021
+            ],
+            [
+              -105.69916,
+              39.70217
+            ],
+            [
+              -105.69912,
+              39.70227
+            ],
+            [
+              -105.69903,
+              39.70225
+            ],
+            [
+              -105.69895,
+              39.70223
+            ],
+            [
+              -105.69899,
+              39.70214
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "candidate_id": "08019-896960",
+      "account_number": "R015334",
+      "parcel_number": "195919400900",
+      "owner_name": "HISTORIC GEORGETOWN INC",
+      "secondary_owner": "",
+      "county": "Clear Creek",
+      "state": "CO",
+      "acres": 122,
+      "situs_address": "Parcel 195919400900 near Clear Creek County",
+      "city": "",
+      "zoning_code": "",
+      "zoning_description": "",
+      "land_use_code": "",
+      "land_use_description": "5",
+      "sale_date": "",
+      "sale_price": 0,
+      "appraised_value": 0,
+      "assessed_value": 6590,
+      "source_updated": "4/23/2026",
+      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
+      "map_url": "https://www.google.com/maps?q=39.702340,-105.699882&t=k",
+      "score": 65,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -105.69981,
+              39.70232
+            ],
+            [
+              -105.69984,
+              39.70224
+            ],
+            [
+              -105.70001,
+              39.70228
+            ],
+            [
+              -105.69998,
+              39.70236
+            ],
+            [
+              -105.69995,
+              39.70245
+            ],
+            [
+              -105.69978,
+              39.70241
+            ],
+            [
+              -105.69981,
+              39.70232
             ]
           ]
         ]
@@ -69769,7 +70423,7 @@
       }
     },
     {
-      "candidate_id": "08019-896887",
+      "candidate_id": "08019-896963",
       "account_number": "R015334",
       "parcel_number": "195919400900",
       "owner_name": "HISTORIC GEORGETOWN INC",
@@ -69789,39 +70443,43 @@
       "assessed_value": 6590,
       "source_updated": "4/23/2026",
       "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702052,-105.698199&t=k",
+      "map_url": "https://www.google.com/maps?q=39.702312,-105.699709&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.69814,
-              39.70203
+              -105.69964,
+              39.70228
             ],
             [
-              -105.69832,
-              39.70205
+              -105.69967,
+              39.7022
             ],
             [
-              -105.6983,
-              39.70209
+              -105.69984,
+              39.70224
             ],
             [
-              -105.69822,
-              39.70207
+              -105.69981,
+              39.70232
             ],
             [
-              -105.69813,
-              39.70205
+              -105.69978,
+              39.70241
             ],
             [
-              -105.69814,
-              39.70204
+              -105.69969,
+              39.70239
             ],
             [
-              -105.69814,
-              39.70203
+              -105.69961,
+              39.70237
+            ],
+            [
+              -105.69964,
+              39.70228
             ]
           ]
         ]
@@ -69947,7 +70605,7 @@
       }
     },
     {
-      "candidate_id": "08019-896936",
+      "candidate_id": "08019-896966",
       "account_number": "R015334",
       "parcel_number": "195919400900",
       "owner_name": "HISTORIC GEORGETOWN INC",
@@ -69967,63 +70625,47 @@
       "assessed_value": 6590,
       "source_updated": "4/23/2026",
       "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702469,-105.699454&t=k",
+      "map_url": "https://www.google.com/maps?q=39.702195,-105.699227&t=k",
       "score": 65,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -105.69933,
-              39.7024
-            ],
-            [
-              -105.69943,
-              39.70215
-            ],
-            [
-              -105.69949,
+              -105.69916,
               39.70217
             ],
             [
-              -105.69947,
-              39.70224
+              -105.69919,
+              39.7021
             ],
             [
-              -105.69943,
-              39.70233
+              -105.69922,
+              39.70211
             ],
             [
-              -105.69939,
-              39.70245
-            ],
-            [
-              -105.69934,
-              39.7026
-            ],
-            [
-              -105.69951,
-              39.70264
-            ],
-            [
-              -105.69959,
-              39.70266
-            ],
-            [
-              -105.69968,
-              39.70268
-            ],
-            [
-              -105.69966,
-              39.70273
-            ],
-            [
-              -105.69925,
-              39.70264
+              -105.69936,
+              39.70214
             ],
             [
               -105.69933,
-              39.7024
+              39.70221
+            ],
+            [
+              -105.6993,
+              39.7023
+            ],
+            [
+              -105.6992,
+              39.70228
+            ],
+            [
+              -105.69912,
+              39.70227
+            ],
+            [
+              -105.69916,
+              39.70217
             ]
           ]
         ]
@@ -70113,69 +70755,6 @@
       }
     },
     {
-      "candidate_id": "08019-896939",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702516,-105.699621&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69956,
-              39.70249
-            ],
-            [
-              -105.69961,
-              39.70237
-            ],
-            [
-              -105.69969,
-              39.70239
-            ],
-            [
-              -105.69978,
-              39.70241
-            ],
-            [
-              -105.69968,
-              39.70268
-            ],
-            [
-              -105.69959,
-              39.70266
-            ],
-            [
-              -105.69951,
-              39.70264
-            ],
-            [
-              -105.69956,
-              39.70249
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "candidate_id": "08019-894530",
       "account_number": "R015334",
       "parcel_number": "195919400900",
@@ -70241,69 +70820,6 @@
             [
               -105.69798,
               39.70298
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-896942",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702462,-105.699468&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69939,
-              39.70245
-            ],
-            [
-              -105.69943,
-              39.70233
-            ],
-            [
-              -105.69952,
-              39.70235
-            ],
-            [
-              -105.69961,
-              39.70237
-            ],
-            [
-              -105.69956,
-              39.70249
-            ],
-            [
-              -105.69951,
-              39.70264
-            ],
-            [
-              -105.69934,
-              39.7026
-            ],
-            [
-              -105.69939,
-              39.70245
             ]
           ]
         ]
@@ -70381,89 +70897,6 @@
       }
     },
     {
-      "candidate_id": "08019-896945",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702422,-105.699150&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69884,
-              39.70255
-            ],
-            [
-              -105.69886,
-              39.70249
-            ],
-            [
-              -105.69895,
-              39.70251
-            ],
-            [
-              -105.69903,
-              39.70253
-            ],
-            [
-              -105.6992,
-              39.70257
-            ],
-            [
-              -105.69924,
-              39.70244
-            ],
-            [
-              -105.6993,
-              39.7023
-            ],
-            [
-              -105.69933,
-              39.70221
-            ],
-            [
-              -105.69936,
-              39.70214
-            ],
-            [
-              -105.69943,
-              39.70215
-            ],
-            [
-              -105.69933,
-              39.7024
-            ],
-            [
-              -105.69925,
-              39.70264
-            ],
-            [
-              -105.69884,
-              39.70255
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "candidate_id": "08019-894565",
       "account_number": "R015334",
       "parcel_number": "195919400900",
@@ -70535,69 +70968,6 @@
       }
     },
     {
-      "candidate_id": "08019-896948",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702397,-105.699157&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69908,
-              39.70239
-            ],
-            [
-              -105.69912,
-              39.70227
-            ],
-            [
-              -105.6992,
-              39.70228
-            ],
-            [
-              -105.6993,
-              39.7023
-            ],
-            [
-              -105.69924,
-              39.70244
-            ],
-            [
-              -105.6992,
-              39.70257
-            ],
-            [
-              -105.69903,
-              39.70253
-            ],
-            [
-              -105.69908,
-              39.70239
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "candidate_id": "08019-894567",
       "account_number": "R015334",
       "parcel_number": "195919400900",
@@ -70659,61 +71029,6 @@
             [
               -105.69794,
               39.70309
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-896951",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702401,-105.700175&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.70016,
-              39.70238
-            ],
-            [
-              -105.70018,
-              39.70232
-            ],
-            [
-              -105.70025,
-              39.70233
-            ],
-            [
-              -105.70019,
-              39.7025
-            ],
-            [
-              -105.70012,
-              39.70248
-            ],
-            [
-              -105.70016,
-              39.70238
             ]
           ]
         ]
@@ -70791,73 +71106,6 @@
       }
     },
     {
-      "candidate_id": "08019-896954",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702392,-105.698976&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69886,
-              39.70249
-            ],
-            [
-              -105.6989,
-              39.70236
-            ],
-            [
-              -105.69895,
-              39.70223
-            ],
-            [
-              -105.69903,
-              39.70225
-            ],
-            [
-              -105.69912,
-              39.70227
-            ],
-            [
-              -105.69908,
-              39.70239
-            ],
-            [
-              -105.69903,
-              39.70253
-            ],
-            [
-              -105.69895,
-              39.70251
-            ],
-            [
-              -105.69886,
-              39.70249
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "candidate_id": "08019-894574",
       "account_number": "R015334",
       "parcel_number": "195919400900",
@@ -70911,65 +71159,6 @@
             [
               -105.69695,
               39.70337
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-896957",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702376,-105.700054&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69998,
-              39.70236
-            ],
-            [
-              -105.70001,
-              39.70228
-            ],
-            [
-              -105.70018,
-              39.70232
-            ],
-            [
-              -105.70016,
-              39.70238
-            ],
-            [
-              -105.70012,
-              39.70248
-            ],
-            [
-              -105.69995,
-              39.70245
-            ],
-            [
-              -105.69998,
-              39.70236
             ]
           ]
         ]
@@ -71033,65 +71222,6 @@
             [
               -105.69733,
               39.70324
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-896960",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702340,-105.699882&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69981,
-              39.70232
-            ],
-            [
-              -105.69984,
-              39.70224
-            ],
-            [
-              -105.70001,
-              39.70228
-            ],
-            [
-              -105.69998,
-              39.70236
-            ],
-            [
-              -105.69995,
-              39.70245
-            ],
-            [
-              -105.69978,
-              39.70241
-            ],
-            [
-              -105.69981,
-              39.70232
             ]
           ]
         ]
@@ -71169,69 +71299,6 @@
       }
     },
     {
-      "candidate_id": "08019-896963",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702312,-105.699709&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69964,
-              39.70228
-            ],
-            [
-              -105.69967,
-              39.7022
-            ],
-            [
-              -105.69984,
-              39.70224
-            ],
-            [
-              -105.69981,
-              39.70232
-            ],
-            [
-              -105.69978,
-              39.70241
-            ],
-            [
-              -105.69969,
-              39.70239
-            ],
-            [
-              -105.69961,
-              39.70237
-            ],
-            [
-              -105.69964,
-              39.70228
-            ]
-          ]
-        ]
-      }
-    },
-    {
       "candidate_id": "08019-894584",
       "account_number": "R015334",
       "parcel_number": "195919400900",
@@ -71293,73 +71360,6 @@
             [
               -105.69713,
               39.70337
-            ]
-          ]
-        ]
-      }
-    },
-    {
-      "candidate_id": "08019-896966",
-      "account_number": "R015334",
-      "parcel_number": "195919400900",
-      "owner_name": "HISTORIC GEORGETOWN INC",
-      "secondary_owner": "",
-      "county": "Clear Creek",
-      "state": "CO",
-      "acres": 122,
-      "situs_address": "Parcel 195919400900 near Clear Creek County",
-      "city": "",
-      "zoning_code": "",
-      "zoning_description": "",
-      "land_use_code": "",
-      "land_use_description": "5",
-      "sale_date": "",
-      "sale_price": 0,
-      "appraised_value": 0,
-      "assessed_value": 6590,
-      "source_updated": "4/23/2026",
-      "source_url": "https://assessor.co.clear-creek.co.us/eagleassessor/taxweb/account.jsp?accountNum=R015334",
-      "map_url": "https://www.google.com/maps?q=39.702195,-105.699227&t=k",
-      "score": 65,
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -105.69916,
-              39.70217
-            ],
-            [
-              -105.69919,
-              39.7021
-            ],
-            [
-              -105.69922,
-              39.70211
-            ],
-            [
-              -105.69936,
-              39.70214
-            ],
-            [
-              -105.69933,
-              39.70221
-            ],
-            [
-              -105.6993,
-              39.7023
-            ],
-            [
-              -105.6992,
-              39.70228
-            ],
-            [
-              -105.69912,
-              39.70227
-            ],
-            [
-              -105.69916,
-              39.70217
             ]
           ]
         ]
